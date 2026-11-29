@@ -1,46 +1,160 @@
 {
-  "updatedAt": "2026-11-28T23:31:50.615975+00:00",
-  "editionId": "2026-11-28",
+  "updatedAt": "2026-11-29T03:58:00.376105+00:00",
+  "editionId": "2026-11-29",
   "failedFeeds": [],
   "translationFailures": 0,
   "articles": [
     {
-      "title": "PF prende Augusto Lima, ex-sócio de Vorcaro no Banco Master",
-      "titleOriginal": "PF prende Augusto Lima, ex-sócio de Vorcaro no Banco Master",
-      "url": "https://www.poder360.com.br/poder-justica/pf-prende-augusto-lima-ex-socio-de-vorcaro-no-banco-master/",
+      "title": "Reforma do Judiciário: mudança dependerá de acordo entre Lula e novo Congresso, dizem especialistas",
+      "titleOriginal": "Reforma do Judiciário: mudança dependerá de acordo entre Lula e novo Congresso, dizem especialistas",
+      "url": "https://g1.globo.com/politica/noticia/2026/11/29/reforma-do-judiciario-mudanca-dependera-de-acordo-entre-lula-e-novo-congresso-dizem-especialistas.ghtml",
       "category": "Eleições",
-      "source": "Poder360",
-      "publishedAt": "2026-11-28T22:40:36+00:00",
+      "source": "G1 Política",
+      "publishedAt": "2026-11-29T03:00:00+00:00",
       "language": "pt",
-      "description": "Medida foi determinada pelo presidente do STF, Edson Fachin; mandado de prisão integra a 11ª fase da operação Compliance Zero",
+      "description": "A Justiça, escultura localizada em frente ao palácio do Supremo Tribunal Federal (STF) Gustavo Moreno/STF Uma nova reforma do Judiciário deve entrar na agenda do novo governo Lula. A implementação",
       "translationStatus": "original",
-      "summary": "Medida foi determinada pelo presidente do STF, Edson Fachin; mandado de prisão integra a 11ª fase da operação Compliance Zero",
-      "topic": "Empresas e mercados",
-      "context": "Resultados, condições de financiamento e expectativas mudam a avaliação de empresas. Alta de uma ação não prova melhora estrutural; confronte a manchete com lucros, dívida e geração de caixa.",
-      "question": "O que mudou nos resultados ou nas expectativas, e em qual horizonte?",
-      "topicEn": "Companies and markets",
-      "contextEn": "Earnings, funding conditions and expectations change how companies are valued. A stock rising does not prove structural improvement; check the headline against profits, debt and cash generation.",
-      "questionEn": "What changed in results or expectations, and over which horizon?",
-      "score": 41.57
+      "summary": "A Justiça, escultura localizada em frente ao palácio do Supremo Tribunal Federal (STF) Gustavo Moreno/STF Uma nova reforma do Judiciário deve entrar na agenda do novo governo Lula. A implementação",
+      "topic": "Eleições e política",
+      "context": "Disputas e decisões políticas influenciam câmbio, juros futuros e apetite por risco. Sondagens medem intenção, não resultado; mercados reagem à diferença entre o esperado e o confirmado.",
+      "question": "O que já estava no preço e o que a notícia muda no cenário eleitoral ou na agenda do governo?",
+      "topicEn": "Elections and politics",
+      "contextEn": "Political disputes and decisions sway the exchange rate, future rates and risk appetite. Polls measure intent, not results; markets react to the gap between expected and confirmed.",
+      "questionEn": "What was already priced in and what does this story change in the electoral landscape or the government agenda?",
+      "score": 41.52
     },
     {
-      "title": "Palmeiras vence Libertadores e fatura R$ 198,8 milhões em premiações",
-      "titleOriginal": "Palmeiras vence Libertadores e fatura R$ 198,8 milhões em premiações",
-      "url": "https://www.poder360.com.br/poder-sportsmkt/palmeiras-vence-libertadores-e-fatura-r-1988-milhoes-em-premiacoes/",
+      "title": "Trama golpista: Decisão do STF sobre Lei da Dosimetria pode beneficiar 455 condenados por crimes graves",
+      "titleOriginal": "Trama golpista: Decisão do STF sobre Lei da Dosimetria pode beneficiar 455 condenados por crimes graves",
+      "url": "https://g1.globo.com/politica/noticia/2026/11/29/trama-golpista-decisao-do-stf-sobre-lei-da-dosimetria-pode-beneficiar-455-condenados-por-crimes-graves.ghtml",
+      "category": "Eleições",
+      "source": "G1 Política",
+      "publishedAt": "2026-11-29T03:00:00+00:00",
+      "language": "pt",
+      "description": "O Supremo Tribunal Federal (STF) deve começar a julgar na sexta-feira (4) a validade da Lei da Dosimetria, que pode abrir caminho para a redução das penas do ex-presidente Jair",
+      "translationStatus": "original",
+      "summary": "O Supremo Tribunal Federal (STF) deve começar a julgar na sexta-feira (4) a validade da Lei da Dosimetria, que pode abrir caminho para a redução das penas do ex-presidente Jair",
+      "topic": "Eleições e política",
+      "context": "Disputas e decisões políticas influenciam câmbio, juros futuros e apetite por risco. Sondagens medem intenção, não resultado; mercados reagem à diferença entre o esperado e o confirmado.",
+      "question": "O que já estava no preço e o que a notícia muda no cenário eleitoral ou na agenda do governo?",
+      "topicEn": "Elections and politics",
+      "contextEn": "Political disputes and decisions sway the exchange rate, future rates and risk appetite. Polls measure intent, not results; markets react to the gap between expected and confirmed.",
+      "questionEn": "What was already priced in and what does this story change in the electoral landscape or the government agenda?",
+      "score": 41.52
+    },
+    {
+      "title": "Congresso tem 150 propostas sobre mudanças do judiciário",
+      "titleOriginal": "Congresso tem 150 propostas sobre mudanças do judiciário",
+      "url": "https://g1.globo.com/politica/noticia/2026/11/29/congresso-pecs-judiciario-levantamento.ghtml",
+      "category": "Eleições",
+      "source": "G1 Política",
+      "publishedAt": "2026-11-29T03:00:00+00:00",
+      "language": "pt",
+      "description": "Cúpula do Senado Federal e prédio do Congresso Nacional durante o amanhecer. Pedro França/Agência Senado O Congresso Nacional tem em tramitação pelo menos 150 propostas de emenda à Constituição (PECs)",
+      "translationStatus": "original",
+      "summary": "Cúpula do Senado Federal e prédio do Congresso Nacional durante o amanhecer. Pedro França/Agência Senado O Congresso Nacional tem em tramitação pelo menos 150 propostas de emenda à Constituição (PECs)",
+      "topic": "Eleições e política",
+      "context": "Disputas e decisões políticas influenciam câmbio, juros futuros e apetite por risco. Sondagens medem intenção, não resultado; mercados reagem à diferença entre o esperado e o confirmado.",
+      "question": "O que já estava no preço e o que a notícia muda no cenário eleitoral ou na agenda do governo?",
+      "topicEn": "Elections and politics",
+      "contextEn": "Political disputes and decisions sway the exchange rate, future rates and risk appetite. Polls measure intent, not results; markets react to the gap between expected and confirmed.",
+      "questionEn": "What was already priced in and what does this story change in the electoral landscape or the government agenda?",
+      "score": 41.52
+    },
+    {
+      "title": "Maioridade penal: Congresso já teve mais de 50 propostas sobre o tema desde 1988",
+      "titleOriginal": "Maioridade penal: Congresso já teve mais de 50 propostas sobre o tema desde 1988",
+      "url": "https://g1.globo.com/politica/noticia/2026/11/29/maioridade-penal-congresso-ja-teve-mais-de-50-propostas-sobre-o-tema-desde-1988.ghtml",
+      "category": "Eleições",
+      "source": "G1 Política",
+      "publishedAt": "2026-11-29T03:00:00+00:00",
+      "language": "pt",
+      "description": "A proposta de redução da maioridade penal, que deve ser analisada nesta semana pela Câmara dos Deputados, não é uma novidade na história do Congresso. Desde a promulgação da Constituição",
+      "translationStatus": "original",
+      "summary": "A proposta de redução da maioridade penal, que deve ser analisada nesta semana pela Câmara dos Deputados, não é uma novidade na história do Congresso. Desde a promulgação da Constituição",
+      "topic": "Eleições e política",
+      "context": "Disputas e decisões políticas influenciam câmbio, juros futuros e apetite por risco. Sondagens medem intenção, não resultado; mercados reagem à diferença entre o esperado e o confirmado.",
+      "question": "O que já estava no preço e o que a notícia muda no cenário eleitoral ou na agenda do governo?",
+      "topicEn": "Elections and politics",
+      "contextEn": "Political disputes and decisions sway the exchange rate, future rates and risk appetite. Polls measure intent, not results; markets react to the gap between expected and confirmed.",
+      "questionEn": "What was already priced in and what does this story change in the electoral landscape or the government agenda?",
+      "score": 41.52
+    },
+    {
+      "title": "Sergio Janikian é eleito presidente do Corinthians",
+      "titleOriginal": "Sergio Janikian é eleito presidente do Corinthians",
+      "url": "https://www.poder360.com.br/poder-sportsmkt/sergio-janikian-e-eleito-presidente-do-corinthians/",
       "category": "Eleições",
       "source": "Poder360",
-      "publishedAt": "2026-11-28T22:16:04+00:00",
+      "publishedAt": "2026-11-29T02:22:39+00:00",
       "language": "pt",
-      "description": "Alviverde conquista o 4º título da competição em sua história; só a vitória na final rende US$ 25 milhões ao clube",
+      "description": "Empresário comandará o clube até 2029 e terá como uma das prioridades a recuperação financeira do Timão",
       "translationStatus": "original",
-      "summary": "Alviverde conquista o 4º título da competição em sua história; só a vitória na final rende US$ 25 milhões ao clube",
-      "topic": "Empresas e mercados",
-      "context": "Resultados, condições de financiamento e expectativas mudam a avaliação de empresas. Alta de uma ação não prova melhora estrutural; confronte a manchete com lucros, dívida e geração de caixa.",
-      "question": "O que mudou nos resultados ou nas expectativas, e em qual horizonte?",
-      "topicEn": "Companies and markets",
-      "contextEn": "Earnings, funding conditions and expectations change how companies are valued. A stock rising does not prove structural improvement; check the headline against profits, debt and cash generation.",
-      "questionEn": "What changed in results or expectations, and over which horizon?",
-      "score": 41.37
+      "summary": "Empresário comandará o clube até 2029 e terá como uma das prioridades a recuperação financeira do Timão",
+      "topic": "Eleições e política",
+      "context": "Disputas e decisões políticas influenciam câmbio, juros futuros e apetite por risco. Sondagens medem intenção, não resultado; mercados reagem à diferença entre o esperado e o confirmado.",
+      "question": "O que já estava no preço e o que a notícia muda no cenário eleitoral ou na agenda do governo?",
+      "topicEn": "Elections and politics",
+      "contextEn": "Political disputes and decisions sway the exchange rate, future rates and risk appetite. Polls measure intent, not results; markets react to the gap between expected and confirmed.",
+      "questionEn": "What was already priced in and what does this story change in the electoral landscape or the government agenda?",
+      "score": 41.21
+    },
+    {
+      "title": "China’s green energy trading revolution",
+      "titleOriginal": "China’s green energy trading revolution",
+      "url": "https://www.ft.com/content/7b8a9115-6d0a-4678-ac78-7fda5b8b7217?syn-25a6b1a6=1",
+      "category": "Mercados",
+      "source": "Financial Times",
+      "publishedAt": "2026-11-29T01:16:40+00:00",
+      "language": "en",
+      "description": "Beijing is building a national market to trade solar and wind power in real time and cut coal consumption",
+      "summary": "Pequim está construindo um mercado nacional para comercializar energia solar e eólica em tempo real e reduzir o consumo de carvão",
+      "translationStatus": "translated",
+      "topic": "Energia e commodities",
+      "context": "Energia e matérias-primas entram nos custos de transporte e produção. Choques de oferta podem afetar a inflação e a renda de países exportadores e importadores de maneiras diferentes.",
+      "question": "A mudança vem da oferta, da demanda ou do risco de interrupção?",
+      "topicEn": "Energy and commodities",
+      "contextEn": "Energy and raw materials feed into transport and production costs. Supply shocks can affect inflation and the income of exporters and importers in different ways.",
+      "questionEn": "Does the move come from supply, demand or disruption risk?",
+      "score": 40.66
+    },
+    {
+      "title": "Amazonas pede ao STF que Pará intensifique combate às queimadas",
+      "titleOriginal": "Amazonas pede ao STF que Pará intensifique combate às queimadas",
+      "url": "https://www.poder360.com.br/poder-justica/amazonas-pede-ao-stf-que-para-intensifique-combate-as-queimadas/",
+      "category": "Eleições",
+      "source": "Poder360",
+      "publishedAt": "2026-11-29T00:21:05+00:00",
+      "language": "pt",
+      "description": "Governo amazonense cita aumento de 281% na concentração de poluentes em Manaus e pede que Estado vizinho apresente medidas emergenciais em até 48 horas",
+      "translationStatus": "original",
+      "summary": "Governo amazonense cita aumento de 281% na concentração de poluentes em Manaus e pede que Estado vizinho apresente medidas emergenciais em até 48 horas",
+      "topic": "Eleições e política",
+      "context": "Disputas e decisões políticas influenciam câmbio, juros futuros e apetite por risco. Sondagens medem intenção, não resultado; mercados reagem à diferença entre o esperado e o confirmado.",
+      "question": "O que já estava no preço e o que a notícia muda no cenário eleitoral ou na agenda do governo?",
+      "topicEn": "Elections and politics",
+      "contextEn": "Political disputes and decisions sway the exchange rate, future rates and risk appetite. Polls measure intent, not results; markets react to the gap between expected and confirmed.",
+      "questionEn": "What was already priced in and what does this story change in the electoral landscape or the government agenda?",
+      "score": 40.19
+    },
+    {
+      "title": "‘Eles continuaram matando’: julgamento de assassinato de ex-presidente para reabrir memórias da violenta guerra às drogas",
+      "titleOriginal": "'They just kept killing': Ex-president's murder trial to re-open memories of violent drug war",
+      "url": "https://www.bbc.co.uk/news/articles/cqlym41jnezgo",
+      "category": "Geopolítica",
+      "source": "BBC News",
+      "publishedAt": "2026-11-28T23:14:55+00:00",
+      "language": "en",
+      "description": "It offers thousands of victims of Rodrigo Duterte's anti-drug campaign the accountability denied since the killings began.",
+      "summary": "Oferece a milhares de vítimas da campanha antidrogas de Rodrigo Duterte a responsabilidade negada desde o início dos assassinatos.",
+      "translationStatus": "translated",
+      "topic": "Comércio e geopolítica",
+      "context": "Conflitos e barreiras comerciais podem alterar cadeias de suprimentos, fretes e fluxos de capital. Um risco político só se traduz em efeito econômico conforme sua duração, escala e exposição dos países.",
+      "question": "Qual é o canal econômico concreto: energia, comércio, moeda ou financiamento?",
+      "topicEn": "Trade and geopolitics",
+      "contextEn": "Conflicts and trade barriers can alter supply chains, freight and capital flows. A political risk only becomes an economic effect through its duration, scale and exposure.",
+      "questionEn": "What is the concrete economic channel: energy, trade, currency or financing?",
+      "score": 39.64
     },
     {
       "title": "Estou com medo de uma quebra do mercado. Devo colocar US$ 400.000 de minhas economias de aposentadoria de US$ 1 milhão em uma anuidade?",
@@ -59,26 +173,7 @@
       "topicEn": "Companies and markets",
       "contextEn": "Earnings, funding conditions and expectations change how companies are valued. A stock rising does not prove structural improvement; check the headline against profits, debt and cash generation.",
       "questionEn": "What changed in results or expectations, and over which horizon?",
-      "score": 41.36
-    },
-    {
-      "title": "Alcolumbre vê Salomão como meio-termo para Lula indicar ao STF",
-      "titleOriginal": "Alcolumbre vê Salomão como meio-termo para Lula indicar ao STF",
-      "url": "https://www.poder360.com.br/poder-justica/alcolumbre-ve-salomao-como-meio-termo-para-lula-indicar-ao-stf/",
-      "category": "Eleições",
-      "source": "Poder360",
-      "publishedAt": "2026-11-28T22:02:52+00:00",
-      "language": "pt",
-      "description": "Presidente do Senado avalia que ministro do STJ seria solução possível entre Rodrigo Pacheco e Jorge Messias; petista cogita indicar novamente o AGU",
-      "translationStatus": "original",
-      "summary": "Presidente do Senado avalia que ministro do STJ seria solução possível entre Rodrigo Pacheco e Jorge Messias; petista cogita indicar novamente o AGU",
-      "topic": "Eleições e política",
-      "context": "Disputas e decisões políticas influenciam câmbio, juros futuros e apetite por risco. Sondagens medem intenção, não resultado; mercados reagem à diferença entre o esperado e o confirmado.",
-      "question": "O que já estava no preço e o que a notícia muda no cenário eleitoral ou na agenda do governo?",
-      "topicEn": "Elections and politics",
-      "contextEn": "Political disputes and decisions sway the exchange rate, future rates and risk appetite. Polls measure intent, not results; markets react to the gap between expected and confirmed.",
-      "questionEn": "What was already priced in and what does this story change in the electoral landscape or the government agenda?",
-      "score": 41.26
+      "score": 39.14
     },
     {
       "title": "A World Liberty Financial, apoiada por Trump, culpa a Binance depois que o token criptográfico cai mais de 50%",
@@ -97,7 +192,7 @@
       "topicEn": "Elections and politics",
       "contextEn": "Political disputes and decisions sway the exchange rate, future rates and risk appetite. Polls measure intent, not results; markets react to the gap between expected and confirmed.",
       "questionEn": "What was already priced in and what does this story change in the electoral landscape or the government agenda?",
-      "score": 40.95
+      "score": 38.73
     },
     {
       "title": "Petróleo: por que o Brent se diferencia do preço do WTI?",
@@ -116,26 +211,26 @@
       "topicEn": "Energy and commodities",
       "contextEn": "Energy and raw materials feed into transport and production costs. Supply shocks can affect inflation and the income of exporters and importers in different ways.",
       "questionEn": "Does the move come from supply, demand or disruption risk?",
-      "score": 47.92
+      "score": 45.7
     },
     {
-      "title": "Black Friday: comércio eletrônico movimenta R$ 5,45 bi na 6ª, alta anual de 3%",
-      "titleOriginal": "Black Friday: comércio eletrônico movimenta R$ 5,45 bi na 6ª, alta anual de 3%",
-      "url": "https://www.infomoney.com.br/consumo/black-friday-comercio-eletronico-movimenta-r-545-bi-na-6a-alta-anual-de-3/",
-      "category": "Brasil",
-      "source": "InfoMoney",
-      "publishedAt": "2026-11-28T20:04:00+00:00",
-      "language": "pt",
-      "description": "Um carrinho de compras em miniatura e a inscrição “Black Friday Sale” aparecem nesta ilustração produzida em 26 de novembro de 2026. REUTERS/Dado Ruvic/Ilustração \" data-large-file=\"https://www.infomoney.com.br/wp-content/uploads/2026/11/2026-11-27T073543Z_618910725_RC27WOAA5NCR_RTRMADP_3_HOLIDAYSHOPPING-RETAIL-BLACK-FRIDAY.jpg?fit=1280%2C853&quality=70&strip=all\" />Número de pedidos cresce",
-      "translationStatus": "original",
-      "summary": "Um carrinho de compras em miniatura e a inscrição “Black Friday Sale” aparecem nesta ilustração produzida em 26 de novembro de 2026. REUTERS/Dado Ruvic/Ilustração \" data-large-file=\"https://www.infomoney.com.br/wp-content/uploads/2026/11/2026-11-27T073543Z_618910725_RC27WOAA5NCR_RTRMADP_3_HOLIDAYSHOPPING-RETAIL-BLACK-FRIDAY.jpg?fit=1280%2C853&quality=70&strip=all\" />Número de pedidos cresce",
-      "topic": "Comércio e geopolítica",
-      "context": "Conflitos e barreiras comerciais podem alterar cadeias de suprimentos, fretes e fluxos de capital. Um risco político só se traduz em efeito econômico conforme sua duração, escala e exposição dos países.",
-      "question": "Qual é o canal econômico concreto: energia, comércio, moeda ou financiamento?",
-      "topicEn": "Trade and geopolitics",
-      "contextEn": "Conflicts and trade barriers can alter supply chains, freight and capital flows. A political risk only becomes an economic effect through its duration, scale and exposure.",
-      "questionEn": "What is the concrete economic channel: energy, trade, currency or financing?",
-      "score": 47.27
+      "title": "Costa Rica proíbe Relator Especial da ONU de entrar no país para receber prêmio",
+      "titleOriginal": "Costa Rica bars UN Special Rapporteur from entering country for award",
+      "url": "https://www.bbc.co.uk/news/articles/c6wy4wkkd97no",
+      "category": "Geopolítica",
+      "source": "BBC News",
+      "publishedAt": "2026-11-28T20:57:51+00:00",
+      "language": "en",
+      "description": "Francesca Albanese, an outspoken critic of Israel's conduct in Gaza, was set to receive an honorary university doctorate, but was stopped at the airport.",
+      "summary": "Francesca Albanese, uma crítica aberta da conduta de Israel em Gaza, estava prestes a receber um doutoramento universitário honorário, mas foi detida no aeroporto.",
+      "translationStatus": "translated",
+      "topic": "Fiscal e atividade",
+      "context": "Atividade e contas públicas influenciam arrecadação, demanda por crédito e percepção de risco. Compare valores reais e nominais, o período de referência e revisões antes de concluir uma tendência.",
+      "question": "O movimento é pontual ou aparece em uma série de dados comparáveis?",
+      "topicEn": "Fiscal and activity",
+      "contextEn": "Activity and public accounts influence tax revenue, credit demand and risk perception. Compare real and nominal values, the reference period and revisions before calling a trend.",
+      "questionEn": "Is the move a one-off or does it show up in a comparable data series?",
+      "score": 8.5
     },
     {
       "title": "Presidente do PL diz que vai se reunir com Lula na terça-feira",
@@ -154,7 +249,7 @@
       "topicEn": "Elections and politics",
       "contextEn": "Political disputes and decisions sway the exchange rate, future rates and risk appetite. Polls measure intent, not results; markets react to the gap between expected and confirmed.",
       "questionEn": "What was already priced in and what does this story change in the electoral landscape or the government agenda?",
-      "score": 39.79
+      "score": 37.57
     },
     {
       "title": "A tentativa da Argentina de impedir a perfuração de petróleo nas Ilhas Malvinas foi rejeitada",
@@ -173,7 +268,7 @@
       "topicEn": "Energy and commodities",
       "contextEn": "Energy and raw materials feed into transport and production costs. Supply shocks can affect inflation and the income of exporters and importers in different ways.",
       "questionEn": "Does the move come from supply, demand or disruption risk?",
-      "score": 39.24
+      "score": 37.03
     },
     {
       "title": "Sanções e bloqueio dos EUA fazem moeda iraniana cair para 3 milhões por dólar e atingir mínima histórica",
@@ -192,7 +287,7 @@
       "topicEn": "Trade and geopolitics",
       "contextEn": "Conflicts and trade barriers can alter supply chains, freight and capital flows. A political risk only becomes an economic effect through its duration, scale and exposure.",
       "questionEn": "What is the concrete economic channel: energy, trade, currency or financing?",
-      "score": 46.12
+      "score": 43.9
     },
     {
       "title": "O bilionário russo com uma participação secreta na Tether",
@@ -211,7 +306,7 @@
       "topicEn": "Trade and geopolitics",
       "contextEn": "Conflicts and trade barriers can alter supply chains, freight and capital flows. A political risk only becomes an economic effect through its duration, scale and exposure.",
       "questionEn": "What is the concrete economic channel: energy, trade, currency or financing?",
-      "score": 38.74
+      "score": 36.52
     },
     {
       "title": "Dezenas de pessoas mortas em ataques militares em Mianmar contra um local de casamento e uma escola",
@@ -230,7 +325,7 @@
       "topicEn": "Fiscal and activity",
       "contextEn": "Activity and public accounts influence tax revenue, credit demand and risk perception. Compare real and nominal values, the reference period and revisions before calling a trend.",
       "questionEn": "Is the move a one-off or does it show up in a comparable data series?",
-      "score": 8.68
+      "score": 6.46
     },
     {
       "title": "Sou casado há 58 anos. É o \"nosso\" dinheiro, não o \"dele\" e o \"dela\". Por que tantos casais mantêm suas finanças separadas?",
@@ -249,7 +344,7 @@
       "topicEn": "Companies and markets",
       "contextEn": "Earnings, funding conditions and expectations change how companies are valued. A stock rising does not prove structural improvement; check the headline against profits, debt and cash generation.",
       "questionEn": "What changed in results or expectations, and over which horizon?",
-      "score": 37.99
+      "score": 35.77
     },
     {
       "title": "Petrobras (PETR4) e as ações favoritas para iniciar a semana; confira as recomendações",
@@ -268,7 +363,7 @@
       "topicEn": "Companies and markets",
       "contextEn": "Earnings, funding conditions and expectations change how companies are valued. A stock rising does not prove structural improvement; check the headline against profits, debt and cash generation.",
       "questionEn": "What changed in results or expectations, and over which horizon?",
-      "score": 44.67
+      "score": 42.45
     },
     {
       "title": "Itaú (ITUB4), BB Seguridade (BBSE3) e outras três ações para investir, segundo a Terra Investimentos",
@@ -287,7 +382,7 @@
       "topicEn": "Companies and markets",
       "contextEn": "Earnings, funding conditions and expectations change how companies are valued. A stock rising does not prove structural improvement; check the headline against profits, debt and cash generation.",
       "questionEn": "What changed in results or expectations, and over which horizon?",
-      "score": 44.65
+      "score": 42.43
     },
     {
       "title": "A guerra no Irã pode abalar as crescentes expectativas de um excedente na oferta de petróleo nos próximos meses",
@@ -306,7 +401,7 @@
       "topicEn": "Energy and commodities",
       "contextEn": "Energy and raw materials feed into transport and production costs. Supply shocks can affect inflation and the income of exporters and importers in different ways.",
       "questionEn": "Does the move come from supply, demand or disruption risk?",
-      "score": 37.53
+      "score": 35.31
     },
     {
       "title": "Qual é a maneira mais eficiente em termos fiscais de doar para instituições de caridade?",
@@ -325,7 +420,7 @@
       "topicEn": "Fiscal and activity",
       "contextEn": "Activity and public accounts influence tax revenue, credit demand and risk perception. Compare real and nominal values, the reference period and revisions before calling a trend.",
       "questionEn": "Is the move a one-off or does it show up in a comparable data series?",
-      "score": 37.46
+      "score": 35.24
     },
     {
       "title": "EUA negam reivindicações do Irã sobre ataque do USS Abraham Lincoln e pedágios em Ormuz",
@@ -344,7 +439,7 @@
       "topicEn": "Trade and geopolitics",
       "contextEn": "Conflicts and trade barriers can alter supply chains, freight and capital flows. A political risk only becomes an economic effect through its duration, scale and exposure.",
       "questionEn": "What is the concrete economic channel: energy, trade, currency or financing?",
-      "score": 37.29
+      "score": 35.07
     },
     {
       "title": "Copilot lidera entre as IAs nas empresas brasileiras; veja como aproveitar a ferramenta para ganhar produtividade",
@@ -363,7 +458,7 @@
       "topicEn": "Companies and markets",
       "contextEn": "Earnings, funding conditions and expectations change how companies are valued. A stock rising does not prove structural improvement; check the headline against profits, debt and cash generation.",
       "questionEn": "What changed in results or expectations, and over which horizon?",
-      "score": 44.24
+      "score": 42.02
     },
     {
       "title": "Efeito Trabuco, dólar em queda e Vamos (VAMO3) dispara 33%: os destaques do Ibovespa na semana",
@@ -382,7 +477,7 @@
       "topicEn": "Companies and markets",
       "contextEn": "Earnings, funding conditions and expectations change how companies are valued. A stock rising does not prove structural improvement; check the headline against profits, debt and cash generation.",
       "questionEn": "What changed in results or expectations, and over which horizon?",
-      "score": 43.92
+      "score": 41.7
     },
     {
       "title": "Tribunal barra tentativa da Argentina de impedir exploração de petróleo nas Ilhas Malvinas; Milei diz que disputa jurídica continua",
@@ -401,7 +496,7 @@
       "topicEn": "Energy and commodities",
       "contextEn": "Energy and raw materials feed into transport and production costs. Supply shocks can affect inflation and the income of exporters and importers in different ways.",
       "questionEn": "Does the move come from supply, demand or disruption risk?",
-      "score": 43.48
+      "score": 41.26
     },
     {
       "title": "S&P corta perspectiva da França para negativa por orçamento e política",
@@ -420,7 +515,7 @@
       "topicEn": "Fiscal and activity",
       "contextEn": "Activity and public accounts influence tax revenue, credit demand and risk perception. Compare real and nominal values, the reference period and revisions before calling a trend.",
       "questionEn": "Is the move a one-off or does it show up in a comparable data series?",
-      "score": 43.42
+      "score": 41.2
     },
     {
       "title": "A OpenAI entra com uma ação contra a Apple por suposto roubo de segredos comerciais",
@@ -439,7 +534,7 @@
       "topicEn": "Trade and geopolitics",
       "contextEn": "Conflicts and trade barriers can alter supply chains, freight and capital flows. A political risk only becomes an economic effect through its duration, scale and exposure.",
       "questionEn": "What is the concrete economic channel: energy, trade, currency or financing?",
-      "score": 36.03
+      "score": 33.81
     },
     {
       "title": "Fundação FHC lamenta declaração de Lula, que chamou ex-presidente de 'morto-vivo'",
@@ -458,7 +553,7 @@
       "topicEn": "Elections and politics",
       "contextEn": "Political disputes and decisions sway the exchange rate, future rates and risk appetite. Polls measure intent, not results; markets react to the gap between expected and confirmed.",
       "questionEn": "What was already priced in and what does this story change in the electoral landscape or the government agenda?",
-      "score": 35.81
+      "score": 33.59
     },
     {
       "title": "Os 3 principais problemas que Trabuco terá que enfrentar na Fazenda no quarto mandato de Lula",
@@ -477,7 +572,26 @@
       "topicEn": "Elections and politics",
       "contextEn": "Political disputes and decisions sway the exchange rate, future rates and risk appetite. Polls measure intent, not results; markets react to the gap between expected and confirmed.",
       "questionEn": "What was already priced in and what does this story change in the electoral landscape or the government agenda?",
-      "score": 41.24
+      "score": 39.02
+    },
+    {
+      "title": "Banco dos EUA é fechado na maior quebra em mais de dois anos",
+      "titleOriginal": "Banco dos EUA é fechado na maior quebra em mais de dois anos",
+      "url": "https://g1.globo.com/economia/noticia/2026/11/28/banco-dos-eua-e-fechado-na-maior-quebra-em-mais-de-dois-anos.ghtml",
+      "category": "Brasil",
+      "source": "G1 Economia",
+      "publishedAt": "2026-11-28T06:08:45+00:00",
+      "language": "pt",
+      "description": "Logotipo do OCC, regulador bancário dos EUA, em imagem ilustrativa de 24 de outubro de 2026. Dado Ruvic/Reuters O United Fidelity Bank, com sede em Evansville, no estado de Indiana,",
+      "translationStatus": "original",
+      "summary": "Logotipo do OCC, regulador bancário dos EUA, em imagem ilustrativa de 24 de outubro de 2026. Dado Ruvic/Reuters O United Fidelity Bank, com sede em Evansville, no estado de Indiana,",
+      "topic": "Empresas e mercados",
+      "context": "Resultados, condições de financiamento e expectativas mudam a avaliação de empresas. Alta de uma ação não prova melhora estrutural; confronte a manchete com lucros, dívida e geração de caixa.",
+      "question": "O que mudou nos resultados ou nas expectativas, e em qual horizonte?",
+      "topicEn": "Companies and markets",
+      "contextEn": "Earnings, funding conditions and expectations change how companies are valued. A stock rising does not prove structural improvement; check the headline against profits, debt and cash generation.",
+      "questionEn": "What changed in results or expectations, and over which horizon?",
+      "score": 38.09
     },
     {
       "title": "Arábia Saudita muda os gastos da Visão 2030 em meio a pressões econômicas e de segurança",
@@ -496,7 +610,7 @@
       "topicEn": "Fiscal and activity",
       "contextEn": "Activity and public accounts influence tax revenue, credit demand and risk perception. Compare real and nominal values, the reference period and revisions before calling a trend.",
       "questionEn": "Is the move a one-off or does it show up in a comparable data series?",
-      "score": 33.24
+      "score": 31.02
     },
     {
       "title": "Irã atingiu os mesmos navios duas vezes para impedir o tráfego do Estreito de Ormuz",
@@ -515,64 +629,7 @@
       "topicEn": "Trade and geopolitics",
       "contextEn": "Conflicts and trade barriers can alter supply chains, freight and capital flows. A political risk only becomes an economic effect through its duration, scale and exposure.",
       "questionEn": "What is the concrete economic channel: energy, trade, currency or financing?",
-      "score": 32.74
-    },
-    {
-      "title": "Oito mortos em queda de helicóptero militar peruano",
-      "titleOriginal": "Eight killed in Peruvian military helicopter crash",
-      "url": "https://www.bbc.co.uk/news/articles/cwp9d85mlp88o",
-      "category": "Geopolítica",
-      "source": "BBC News",
-      "publishedAt": "2026-11-28T04:19:16+00:00",
-      "language": "en",
-      "description": "The pilot was the sole survivor of the crash during a rescue mission in a remote area known for drug trafficking.",
-      "summary": "O piloto foi o único sobrevivente do acidente durante uma missão de resgate em uma área remota conhecida pelo tráfico de drogas.",
-      "translationStatus": "translated",
-      "topic": "Fiscal e atividade",
-      "context": "Atividade e contas públicas influenciam arrecadação, demanda por crédito e percepção de risco. Compare valores reais e nominais, o período de referência e revisões antes de concluir uma tendência.",
-      "question": "O movimento é pontual ou aparece em uma série de dados comparáveis?",
-      "topicEn": "Fiscal and activity",
-      "contextEn": "Activity and public accounts influence tax revenue, credit demand and risk perception. Compare real and nominal values, the reference period and revisions before calling a trend.",
-      "questionEn": "Is the move a one-off or does it show up in a comparable data series?",
-      "score": 2.4
-    },
-    {
-      "title": "Fios clandestinos terão prazo para ser regularizados; entenda regras aprovadas pelo Congresso sobre compartilhamento de postes",
-      "titleOriginal": "Fios clandestinos terão prazo para ser regularizados; entenda regras aprovadas pelo Congresso sobre compartilhamento de postes",
-      "url": "https://g1.globo.com/politica/noticia/2026/11/28/fios-clandestinos-terao-prazo-para-ser-regularizados-entenda-regras-aprovadas-pelo-congresso-sobre-compartilhamento-de-postes.ghtml",
-      "category": "Eleições",
-      "source": "G1 Política",
-      "publishedAt": "2026-11-28T03:00:00+00:00",
-      "language": "pt",
-      "description": "O Congresso Nacional concluiu neste mês a análise de um projeto de lei que redefine as regras para o compartilhamento dos postes. A proposta estabelece novas normas de fiscalização, cria",
-      "translationStatus": "original",
-      "summary": "O Congresso Nacional concluiu neste mês a análise de um projeto de lei que redefine as regras para o compartilhamento dos postes. A proposta estabelece novas normas de fiscalização, cria",
-      "topic": "Eleições e política",
-      "context": "Disputas e decisões políticas influenciam câmbio, juros futuros e apetite por risco. Sondagens medem intenção, não resultado; mercados reagem à diferença entre o esperado e o confirmado.",
-      "question": "O que já estava no preço e o que a notícia muda no cenário eleitoral ou na agenda do governo?",
-      "topicEn": "Elections and politics",
-      "contextEn": "Political disputes and decisions sway the exchange rate, future rates and risk appetite. Polls measure intent, not results; markets react to the gap between expected and confirmed.",
-      "questionEn": "What was already priced in and what does this story change in the electoral landscape or the government agenda?",
-      "score": 31.74
-    },
-    {
-      "title": "A inflação faz com que os compradores busquem valor. Isso é um bom presságio para a Black Friday",
-      "titleOriginal": "Inflation has shoppers hunting for value. That bodes well for Black Friday",
-      "url": "https://www.cnbc.com/2026/11/27/black-friday-2026-inflation-value-deals.html",
-      "category": "Mercados",
-      "source": "CNBC",
-      "publishedAt": "2026-11-27T22:00:57+00:00",
-      "language": "en",
-      "description": "Even as consumers face macroeconomic headwinds, retailers are expecting robust holiday spending through Black Friday and beyond.",
-      "summary": "Mesmo que os consumidores enfrentem dificuldades macroeconómicas, os retalhistas esperam gastos robustos nas férias durante a Black Friday e depois.",
-      "translationStatus": "translated",
-      "topic": "Juros e inflação",
-      "context": "Juros alteram o custo do crédito e a taxa usada para avaliar investimentos. Inflação e expectativas influenciam decisões dos bancos centrais; a reação dos ativos depende do que já estava nos preços.",
-      "question": "O dado mudou a expectativa para os próximos juros ou apenas confirmou o esperado?",
-      "topicEn": "Rates and inflation",
-      "contextEn": "Rates change the cost of credit and the discount rate used to value investments. Inflation and expectations steer central banks; asset reactions depend on what was already priced in.",
-      "questionEn": "Did the data shift expectations for the next rates or merely confirm what was expected?",
-      "score": 30.0
+      "score": 30.52
     },
     {
       "title": "STF: Dino suspende emendas parlamentares de Flávio Bolsonaro",
@@ -630,25 +687,6 @@
       "contextEn": "Conflicts and trade barriers can alter supply chains, freight and capital flows. A political risk only becomes an economic effect through its duration, scale and exposure.",
       "questionEn": "What is the concrete economic channel: energy, trade, currency or financing?",
       "score": 30.0
-    },
-    {
-      "title": "Por que há uma escassez de mecânicos de elevadores \"mágicos\"?",
-      "titleOriginal": "Why is there a shortage of 'wizard' elevator mechanics?",
-      "url": "https://www.bbc.co.uk/news/articles/c52e8k19y94mo",
-      "category": "Mundo",
-      "source": "BBC News",
-      "publishedAt": "2026-11-27T00:02:19+00:00",
-      "language": "en",
-      "description": "The pay is good and there's lots of work, so what's behind the shortage of elevator mechanics?",
-      "summary": "O salário é bom e há muito trabalho, então o que está por trás da escassez de mecânicos de elevadores?",
-      "translationStatus": "translated",
-      "topic": "Fiscal e atividade",
-      "context": "Atividade e contas públicas influenciam arrecadação, demanda por crédito e percepção de risco. Compare valores reais e nominais, o período de referência e revisões antes de concluir uma tendência.",
-      "question": "O movimento é pontual ou aparece em uma série de dados comparáveis?",
-      "topicEn": "Fiscal and activity",
-      "contextEn": "Activity and public accounts influence tax revenue, credit demand and risk perception. Compare real and nominal values, the reference period and revisions before calling a trend.",
-      "questionEn": "Is the move a one-off or does it show up in a comparable data series?",
-      "score": 0.0
     },
     {
       "title": "Reino Unido pagará taxa de “participação” para entregar acordos da UE",
@@ -725,52 +763,14 @@
       "contextEn": "Political disputes and decisions sway the exchange rate, future rates and risk appetite. Polls measure intent, not results; markets react to the gap between expected and confirmed.",
       "questionEn": "What was already priced in and what does this story change in the electoral landscape or the government agenda?",
       "score": 30.0
-    },
-    {
-      "title": "CCJ do Senado aprova PEC sobre papel da União no financiamento do DF",
-      "titleOriginal": "CCJ do Senado aprova PEC sobre papel da União no financiamento do DF",
-      "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-11/ccj-do-senado-aprova-pec-sobre-papel-da-uniao-no-financiamento-do-df",
-      "category": "Eleições",
-      "source": "Agência Brasil",
-      "publishedAt": "2026-11-25T16:09:00+00:00",
-      "language": "pt",
-      "description": "A Comissão de Constituição e Justiça (CCJ) do Senado aprovou, nesta quarta-feira (25), proposta de emenda à Constituição (PEC) que altera o artigo que define a responsabilidade da União no",
-      "translationStatus": "original",
-      "summary": "A Comissão de Constituição e Justiça (CCJ) do Senado aprovou, nesta quarta-feira (25), proposta de emenda à Constituição (PEC) que altera o artigo que define a responsabilidade da União no",
-      "topic": "Eleições e política",
-      "context": "Disputas e decisões políticas influenciam câmbio, juros futuros e apetite por risco. Sondagens medem intenção, não resultado; mercados reagem à diferença entre o esperado e o confirmado.",
-      "question": "O que já estava no preço e o que a notícia muda no cenário eleitoral ou na agenda do governo?",
-      "topicEn": "Elections and politics",
-      "contextEn": "Political disputes and decisions sway the exchange rate, future rates and risk appetite. Polls measure intent, not results; markets react to the gap between expected and confirmed.",
-      "questionEn": "What was already priced in and what does this story change in the electoral landscape or the government agenda?",
-      "score": 30.0
-    },
-    {
-      "title": "Efeito Americanas: CCJ do Senado tipifica crime de fraude contábil",
-      "titleOriginal": "Efeito Americanas: CCJ do Senado tipifica crime de fraude contábil",
-      "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-11/efeito-americanas-ccj-do-senado-tipifica-crime-de-fraude-contabil",
-      "category": "Eleições",
-      "source": "Agência Brasil",
-      "publishedAt": "2026-11-25T13:39:00+00:00",
-      "language": "pt",
-      "description": "Em resposta ao escândalo das Lojas Americanas, a Comissão de Constituição e Justiça (CCJ) do Senado aprovou, nesta quarta-feira (25), projeto de lei (PL) que tipifica o crime de fraude",
-      "translationStatus": "original",
-      "summary": "Em resposta ao escândalo das Lojas Americanas, a Comissão de Constituição e Justiça (CCJ) do Senado aprovou, nesta quarta-feira (25), projeto de lei (PL) que tipifica o crime de fraude",
-      "topic": "Eleições e política",
-      "context": "Disputas e decisões políticas influenciam câmbio, juros futuros e apetite por risco. Sondagens medem intenção, não resultado; mercados reagem à diferença entre o esperado e o confirmado.",
-      "question": "O que já estava no preço e o que a notícia muda no cenário eleitoral ou na agenda do governo?",
-      "topicEn": "Elections and politics",
-      "contextEn": "Political disputes and decisions sway the exchange rate, future rates and risk appetite. Polls measure intent, not results; markets react to the gap between expected and confirmed.",
-      "questionEn": "What was already priced in and what does this story change in the electoral landscape or the government agenda?",
-      "score": 30.0
     }
   ],
   "briefing": [
-    "https://www.poder360.com.br/poder-justica/pf-prende-augusto-lima-ex-socio-de-vorcaro-no-banco-master/",
-    "https://www.poder360.com.br/poder-justica/alcolumbre-ve-salomao-como-meio-termo-para-lula-indicar-ao-stf/",
-    "https://www.infomoney.com.br/mercados/petroleo-por-que-o-brent-se-diferencia-do-preco-do-wti/",
-    "https://www.infomoney.com.br/consumo/black-friday-comercio-eletronico-movimenta-r-545-bi-na-6a-alta-anual-de-3/",
-    "https://www.bbc.co.uk/news/articles/cm752q30q5leo"
+    "https://g1.globo.com/politica/noticia/2026/11/29/reforma-do-judiciario-mudanca-dependera-de-acordo-entre-lula-e-novo-congresso-dizem-especialistas.ghtml",
+    "https://www.ft.com/content/7b8a9115-6d0a-4678-ac78-7fda5b8b7217?syn-25a6b1a6=1",
+    "https://www.bbc.co.uk/news/articles/cqlym41jnezgo",
+    "https://www.marketwatch.com/story/were-in-our-50s-and-terrified-of-a-market-crash-should-we-put-400-000-of-our-1-million-retirement-savings-into-an-annuity-1943f240?mod=mw_rss_topstories",
+    "https://www.bbc.co.uk/news/articles/c6wy4wkkd97no"
   ],
   "indicators": [
     {
@@ -792,7 +792,7 @@
       "referenceDate": "27/11/2026",
       "source": "Banco Central · SGS",
       "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.1/dados/ultimos/10?formato=json",
-      "checkedAt": "2026-11-28T23:31:51.672937+00:00",
+      "checkedAt": "2026-11-29T03:58:01.147699+00:00",
       "status": "ok"
     },
     {
@@ -803,7 +803,7 @@
       "referenceDate": "01/10/2026",
       "source": "Banco Central · SGS",
       "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.433/dados/ultimos/10?formato=json",
-      "checkedAt": "2026-11-28T23:31:51.674437+00:00",
+      "checkedAt": "2026-11-29T03:58:00.685590+00:00",
       "status": "ok"
     },
     {
@@ -814,7 +814,7 @@
       "referenceDate": "01/10/2026",
       "source": "Banco Central · SGS",
       "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.13522/dados/ultimos/10?formato=json",
-      "checkedAt": "2026-11-28T23:31:51.680530+00:00",
+      "checkedAt": "2026-11-29T03:58:01.142963+00:00",
       "status": "ok"
     }
   ],
@@ -893,7 +893,7 @@
         "url": "https://www.bls.gov/schedule/"
       }
     ],
-    "checkedAt": "2026-11-28T23:31:51.977886+00:00"
+    "checkedAt": "2026-11-29T03:58:01.451514+00:00"
   },
   "method": "Seleção automática por atualidade, relevância temática e diversidade; resumo extraído da descrição RSS, com tradução automática quando disponível. Contexto educativo por tema, sem previsão de preços."
 }
