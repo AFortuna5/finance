@@ -1,20 +1,39 @@
 {
-  "updatedAt": "2026-12-06T00:37:43.355797+00:00",
-  "editionId": "2026-12-05",
+  "updatedAt": "2026-12-06T08:15:39.028835+00:00",
+  "editionId": "2026-12-06",
   "failedFeeds": [],
   "translationFailures": 0,
   "articles": [
     {
-      "title": "Bolsonaro seguirá com medicação oral e fisioterapia em casa",
-      "titleOriginal": "Bolsonaro seguirá com medicação oral e fisioterapia em casa",
-      "url": "https://www.poder360.com.br/poder-gente/bolsonaro-seguira-com-medicacao-oral-e-fisioterapia-em-casa/",
-      "category": "Eleições",
-      "source": "Poder360",
-      "publishedAt": "2026-12-05T23:56:47+00:00",
-      "language": "pt",
-      "description": "Médico do ex-presidente destacou a necessidade de recuperação pulmonar depois de 4 episódios de pneumonia em 15 meses",
-      "translationStatus": "original",
-      "summary": "Médico do ex-presidente destacou a necessidade de recuperação pulmonar depois de 4 episódios de pneumonia em 15 meses",
+      "title": "Chefe militar do Hamas morto em ataque noturno em Gaza, diz IDF",
+      "titleOriginal": "Hamas military chief killed in overnight Gaza strike, says IDF",
+      "url": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo",
+      "category": "Geopolítica",
+      "source": "BBC News",
+      "publishedAt": "2026-12-06T08:13:55+00:00",
+      "language": "en",
+      "description": "The IDF says Nafiz Sabih, the head of Hamas's military wing, was killed \"to remove the threat he posed\".",
+      "summary": "As IDF afirmam que Nafiz Sabih, chefe da ala militar do Hamas, foi morto “para remover a ameaça que representava”.",
+      "translationStatus": "translated",
+      "topic": "Fiscal e atividade",
+      "context": "Atividade e contas públicas influenciam arrecadação, demanda por crédito e percepção de risco. Compare valores reais e nominais, o período de referência e revisões antes de concluir uma tendência.",
+      "question": "O movimento é pontual ou aparece em uma série de dados comparáveis?",
+      "topicEn": "Fiscal and activity",
+      "contextEn": "Activity and public accounts influence tax revenue, credit demand and risk perception. Compare real and nominal values, the reference period and revisions before calling a trend.",
+      "questionEn": "Is the move a one-off or does it show up in a comparable data series?",
+      "score": 11.99
+    },
+    {
+      "title": "Dois britânicos libertados após 18 anos de prisão no Dubai",
+      "titleOriginal": "Two British men freed after 18 years in Dubai prison",
+      "url": "https://www.bbc.co.uk/news/articles/c6x208vg39yvo",
+      "category": "Mundo",
+      "source": "BBC News",
+      "publishedAt": "2026-12-06T07:34:17+00:00",
+      "language": "en",
+      "description": "Ryan Cornelius and Charles Ridley completed their original 10-year prison sentences in 2018, but UAE authorities extended their detention",
+      "summary": "Ryan Cornelius e Charles Ridley cumpriram as penas originais de 10 anos de prisão em 2018, mas as autoridades dos Emirados Árabes Unidos prolongaram a sua detenção",
+      "translationStatus": "translated",
       "topic": "Fiscal e atividade",
       "context": "Atividade e contas públicas influenciam arrecadação, demanda por crédito e percepção de risco. Compare valores reais e nominais, o período de referência e revisões antes de concluir uma tendência.",
       "question": "O movimento é pontual ou aparece em uma série de dados comparáveis?",
@@ -24,80 +43,194 @@
       "score": 11.66
     },
     {
-      "title": "Centrais sindicais pedem permanência de Marinho no Lula 4",
-      "titleOriginal": "Centrais sindicais pedem permanência de Marinho no Lula 4",
-      "url": "https://www.poder360.com.br/poder-governo/centrais-sindicais-pedem-permanencia-de-marinho-no-lula-4/",
+      "title": "China tenta proibir que pessoas se apaixonem por robôs",
+      "titleOriginal": "China tenta proibir que pessoas se apaixonem por robôs",
+      "url": "https://g1.globo.com/tecnologia/noticia/2026/12/06/china-tenta-proibir-que-pessoas-se-apaixonem-por-robos.ghtml",
+      "category": "Brasil",
+      "source": "G1 Economia",
+      "publishedAt": "2026-12-06T06:00:00+00:00",
+      "language": "pt",
+      "description": "'Terceirizar' a vida para a IA pode ser um problema? A China propôs novas regras para impedir que pessoas se apaixonem por robôs. De acordo com as propostas do Ministério",
+      "translationStatus": "original",
+      "summary": "'Terceirizar' a vida para a IA pode ser um problema? A China propôs novas regras para impedir que pessoas se apaixonem por robôs. De acordo com as propostas do Ministério",
+      "topic": "Comércio e geopolítica",
+      "context": "Conflitos e barreiras comerciais podem alterar cadeias de suprimentos, fretes e fluxos de capital. Um risco político só se traduz em efeito econômico conforme sua duração, escala e exposição dos países.",
+      "question": "Qual é o canal econômico concreto: energia, comércio, moeda ou financiamento?",
+      "topicEn": "Trade and geopolitics",
+      "contextEn": "Conflicts and trade barriers can alter supply chains, freight and capital flows. A political risk only becomes an economic effect through its duration, scale and exposure.",
+      "questionEn": "What is the concrete economic channel: energy, trade, currency or financing?",
+      "score": 47.87
+    },
+    {
+      "title": "‘Comprando um extintor de incêndio dos incendiários’: banqueiros furiosos com o risco de IA da Big Tech",
+      "titleOriginal": "‘Buying a fire extinguisher from the arsonists’: Bankers fume about Big Tech’s AI risk",
+      "url": "https://www.ft.com/content/523d684d-0aca-409b-9ba6-5f8623f189f1?syn-25a6b1a6=1",
+      "category": "Mercados",
+      "source": "Financial Times",
+      "publishedAt": "2026-12-06T05:00:15+00:00",
+      "language": "en",
+      "description": "Frustration mounts over the cost of protecting the world’s financial systems from cyber attacks",
+      "summary": "A frustração aumenta com o custo de proteger os sistemas financeiros mundiais contra ataques cibernéticos",
+      "translationStatus": "translated",
+      "topic": "Empresas e mercados",
+      "context": "Resultados, condições de financiamento e expectativas mudam a avaliação de empresas. Alta de uma ação não prova melhora estrutural; confronte a manchete com lucros, dívida e geração de caixa.",
+      "question": "O que mudou nos resultados ou nas expectativas, e em qual horizonte?",
+      "topicEn": "Companies and markets",
+      "contextEn": "Earnings, funding conditions and expectations change how companies are valued. A stock rising does not prove structural improvement; check the headline against profits, debt and cash generation.",
+      "questionEn": "What changed in results or expectations, and over which horizon?",
+      "score": 40.37
+    },
+    {
+      "title": "Wall Street se prepara para passar a noite inteira na negociação de ações",
+      "titleOriginal": "Wall Street prepares to pull an all-nighter on stock trading",
+      "url": "https://www.ft.com/content/bc842478-fa8b-45c4-b277-7ae26898cf2f?syn-25a6b1a6=1",
+      "category": "Mercados",
+      "source": "Financial Times",
+      "publishedAt": "2026-12-06T05:00:15+00:00",
+      "language": "en",
+      "description": "NYSE and Nasdaq extend their opening hours to cater to global investors",
+      "summary": "NYSE e Nasdaq ampliam seus horários de funcionamento para atender investidores globais",
+      "translationStatus": "translated",
+      "topic": "Empresas e mercados",
+      "context": "Resultados, condições de financiamento e expectativas mudam a avaliação de empresas. Alta de uma ação não prova melhora estrutural; confronte a manchete com lucros, dívida e geração de caixa.",
+      "question": "O que mudou nos resultados ou nas expectativas, e em qual horizonte?",
+      "topicEn": "Companies and markets",
+      "contextEn": "Earnings, funding conditions and expectations change how companies are valued. A stock rising does not prove structural improvement; check the headline against profits, debt and cash generation.",
+      "questionEn": "What changed in results or expectations, and over which horizon?",
+      "score": 40.37
+    },
+    {
+      "title": "OPINIÃO. Não se finja de morto: repense sua empresa. O que vi no Vale",
+      "titleOriginal": "OPINIÃO. Não se finja de morto: repense sua empresa. O que vi no Vale",
+      "url": "https://braziljournal.com/opiniao-nao-se-finja-de-morto-repense-sua-empresa-o-que-vi-no-vale",
+      "category": "Brasil",
+      "source": "Brazil Journal",
+      "publishedAt": "2026-12-06T03:10:00+00:00",
+      "language": "pt",
+      "description": "Estou voltando a São Paulo depois de uma semana de imersão no Vale do Silício. Saio do futuro e volto para o presente. A cabeça está acelerada, e o sentimento",
+      "translationStatus": "original",
+      "summary": "Estou voltando a São Paulo depois de uma semana de imersão no Vale do Silício. Saio do futuro e volto para o presente. A cabeça está acelerada, e o sentimento",
+      "topic": "Empresas e mercados",
+      "context": "Resultados, condições de financiamento e expectativas mudam a avaliação de empresas. Alta de uma ação não prova melhora estrutural; confronte a manchete com lucros, dívida e geração de caixa.",
+      "question": "O que mudou nos resultados ou nas expectativas, e em qual horizonte?",
+      "topicEn": "Companies and markets",
+      "contextEn": "Earnings, funding conditions and expectations change how companies are valued. A stock rising does not prove structural improvement; check the headline against profits, debt and cash generation.",
+      "questionEn": "What changed in results or expectations, and over which horizon?",
+      "score": 46.45
+    },
+    {
+      "title": "Luigi Mangione pede desculpas por assassinar CEO da UnitedHealthcare",
+      "titleOriginal": "Luigi Mangione pede desculpas por assassinar CEO da UnitedHealthcare",
+      "url": "https://www.poder360.com.br/poder-internacional/luigi-mangione-pede-desculpas-por-assassinar-ceo-da-unitedhealthcare/",
       "category": "Eleições",
       "source": "Poder360",
-      "publishedAt": "2026-12-05T23:36:57+00:00",
+      "publishedAt": "2026-12-06T03:09:10+00:00",
       "language": "pt",
-      "description": "Carta enviada ao presidente reúne 8 entidades que defendem a continuidade do ministro do Trabalho em 2027",
+      "description": "Norte-americano confessou ter matado Brian Thompson em 2024; escreveu carta à juíza que definirá sua pena em 18 de dezembro",
       "translationStatus": "original",
-      "summary": "Carta enviada ao presidente reúne 8 entidades que defendem a continuidade do ministro do Trabalho em 2027",
+      "summary": "Norte-americano confessou ter matado Brian Thompson em 2024; escreveu carta à juíza que definirá sua pena em 18 de dezembro",
       "topic": "Fiscal e atividade",
       "context": "Atividade e contas públicas influenciam arrecadação, demanda por crédito e percepção de risco. Compare valores reais e nominais, o período de referência e revisões antes de concluir uma tendência.",
       "question": "O movimento é pontual ou aparece em uma série de dados comparáveis?",
       "topicEn": "Fiscal and activity",
       "contextEn": "Activity and public accounts influence tax revenue, credit demand and risk perception. Compare real and nominal values, the reference period and revisions before calling a trend.",
       "questionEn": "Is the move a one-off or does it show up in a comparable data series?",
-      "score": 11.49
+      "score": 9.45
     },
     {
-      "title": "RJ soma 634 casos de mpox; nova variante predomina em exames",
-      "titleOriginal": "RJ soma 634 casos de mpox; nova variante predomina em exames",
-      "url": "https://www.poder360.com.br/poder-saude/rio-soma-634-casos-de-mpox-nova-variante-predomina-em-exames/",
-      "category": "Eleições",
-      "source": "Poder360",
-      "publishedAt": "2026-12-05T23:31:10+00:00",
-      "language": "pt",
-      "description": "Pesquisa da UFRJ identificou linhagem do vírus em 77% das amostras analisadas; Estado registrou duas mortes em 2026",
-      "translationStatus": "original",
-      "summary": "Pesquisa da UFRJ identificou linhagem do vírus em 77% das amostras analisadas; Estado registrou duas mortes em 2026",
-      "topic": "Fiscal e atividade",
-      "context": "Atividade e contas públicas influenciam arrecadação, demanda por crédito e percepção de risco. Compare valores reais e nominais, o período de referência e revisões antes de concluir uma tendência.",
-      "question": "O movimento é pontual ou aparece em uma série de dados comparáveis?",
-      "topicEn": "Fiscal and activity",
-      "contextEn": "Activity and public accounts influence tax revenue, credit demand and risk perception. Compare real and nominal values, the reference period and revisions before calling a trend.",
-      "questionEn": "Is the move a one-off or does it show up in a comparable data series?",
-      "score": 11.45
-    },
-    {
-      "title": "Cleitinho diz que será “pior que Bukele” e vai “matar o criminoso”",
-      "titleOriginal": "Cleitinho diz que será “pior que Bukele” e vai “matar o criminoso”",
-      "url": "https://www.poder360.com.br/poder-seguranca-publica/cleitinho-diz-que-sera-pior-que-bukele-e-vai-matar-o-criminoso/",
-      "category": "Eleições",
-      "source": "Poder360",
-      "publishedAt": "2026-12-05T23:25:56+00:00",
-      "language": "pt",
-      "description": "No entanto, o governador eleito de Minas defendeu a expansão de unidades prisionais humanitárias para condenados que queiram ser ressocializados",
-      "translationStatus": "original",
-      "summary": "No entanto, o governador eleito de Minas defendeu a expansão de unidades prisionais humanitárias para condenados que queiram ser ressocializados",
-      "topic": "Fiscal e atividade",
-      "context": "Atividade e contas públicas influenciam arrecadação, demanda por crédito e percepção de risco. Compare valores reais e nominais, o período de referência e revisões antes de concluir uma tendência.",
-      "question": "O movimento é pontual ou aparece em uma série de dados comparáveis?",
-      "topicEn": "Fiscal and activity",
-      "contextEn": "Activity and public accounts influence tax revenue, credit demand and risk perception. Compare real and nominal values, the reference period and revisions before calling a trend.",
-      "questionEn": "Is the move a one-off or does it show up in a comparable data series?",
-      "score": 11.4
-    },
-    {
-      "title": "Jair Bolsonaro recebe alta após 16 dias internado em Brasília",
-      "titleOriginal": "Jair Bolsonaro recebe alta após 16 dias internado em Brasília",
-      "url": "https://g1.globo.com/politica/noticia/2026/12/05/jair-bolsonaro-recebe-alta-apos-dias-internado-em-brasilia.ghtml",
+      "title": "No Conselhão de Lula, Trabuco defendeu ‘transformar pobres em consumidores’ e criticou custo do crédito",
+      "titleOriginal": "No Conselhão de Lula, Trabuco defendeu ‘transformar pobres em consumidores’ e criticou custo do crédito",
+      "url": "https://g1.globo.com/politica/noticia/2026/12/06/no-conselhao-de-lula-trabuco-defendeu-transformar-pobres-em-consumidores-e-criticou-custo-do-credito.ghtml",
       "category": "Eleições",
       "source": "G1 Política",
-      "publishedAt": "2026-12-05T22:59:51+00:00",
+      "publishedAt": "2026-12-06T03:00:00+00:00",
       "language": "pt",
-      "description": "O ex-presidente Jair Bolsonaro (PL) recebeu alta neste sábado (5), após passar 16 dias internado por conta de um diagnóstico de obstrução intestinal e pneumonia. \"A sequência agora é tratamento",
+      "description": "Ana Flor: novo pacote fiscal vai ter o aval de Trabuco O futuro ministro da Fazenda, Luiz Carlos Trabuco, defendeu em 2023 que a dívida externa do Brasil \"não é",
       "translationStatus": "original",
-      "summary": "O ex-presidente Jair Bolsonaro (PL) recebeu alta neste sábado (5), após passar 16 dias internado por conta de um diagnóstico de obstrução intestinal e pneumonia. \"A sequência agora é tratamento",
+      "summary": "Ana Flor: novo pacote fiscal vai ter o aval de Trabuco O futuro ministro da Fazenda, Luiz Carlos Trabuco, defendeu em 2023 que a dívida externa do Brasil \"não é",
+      "topic": "Empresas e mercados",
+      "context": "Resultados, condições de financiamento e expectativas mudam a avaliação de empresas. Alta de uma ação não prova melhora estrutural; confronte a manchete com lucros, dívida e geração de caixa.",
+      "question": "O que mudou nos resultados ou nas expectativas, e em qual horizonte?",
+      "topicEn": "Companies and markets",
+      "contextEn": "Earnings, funding conditions and expectations change how companies are valued. A stock rising does not prove structural improvement; check the headline against profits, debt and cash generation.",
+      "questionEn": "What changed in results or expectations, and over which horizon?",
+      "score": 39.37
+    },
+    {
+      "title": "Deputado federal José Rocha é encontrado após desaparecer em trilha",
+      "titleOriginal": "Deputado federal José Rocha é encontrado após desaparecer em trilha",
+      "url": "https://g1.globo.com/politica/noticia/2026/12/05/deputado-federal-jose-rocha-e-encontrado-apos-desaparecer-em-trilha.ghtml",
+      "category": "Eleições",
+      "source": "G1 Política",
+      "publishedAt": "2026-12-06T02:53:55+00:00",
+      "language": "pt",
+      "description": "Deputado federal José Rocha (União Brasil) Reprodução/Redes Sociais O deputado federal José Rocha (União Brasil) foi encontrado na noite deste sábado (5) após ter desaparecido em uma trilha de quadriciclo",
+      "translationStatus": "original",
+      "summary": "Deputado federal José Rocha (União Brasil) Reprodução/Redes Sociais O deputado federal José Rocha (União Brasil) foi encontrado na noite deste sábado (5) após ter desaparecido em uma trilha de quadriciclo",
       "topic": "Fiscal e atividade",
       "context": "Atividade e contas públicas influenciam arrecadação, demanda por crédito e percepção de risco. Compare valores reais e nominais, o período de referência e revisões antes de concluir uma tendência.",
       "question": "O movimento é pontual ou aparece em uma série de dados comparáveis?",
       "topicEn": "Fiscal and activity",
       "contextEn": "Activity and public accounts influence tax revenue, credit demand and risk perception. Compare real and nominal values, the reference period and revisions before calling a trend.",
       "questionEn": "Is the move a one-off or does it show up in a comparable data series?",
-      "score": 11.18
+      "score": 9.32
+    },
+    {
+      "title": "Mesmo proibidas, bets podem anunciar na Copa do Mundo Feminina",
+      "titleOriginal": "Mesmo proibidas, bets podem anunciar na Copa do Mundo Feminina",
+      "url": "https://www.poder360.com.br/poder-sportsmkt/mesmo-proibidas-bets-podem-anunciar-na-copa-do-mundo-feminina/",
+      "category": "Eleições",
+      "source": "Poder360",
+      "publishedAt": "2026-12-06T02:23:00+00:00",
+      "language": "pt",
+      "description": "Governo manteve artigo de lei que autoriza a divulgação de sites de apostas desde que não haja oferta dos serviços no Brasil",
+      "translationStatus": "original",
+      "summary": "Governo manteve artigo de lei que autoriza a divulgação de sites de apostas desde que não haja oferta dos serviços no Brasil",
+      "topic": "Fiscal e atividade",
+      "context": "Atividade e contas públicas influenciam arrecadação, demanda por crédito e percepção de risco. Compare valores reais e nominais, o período de referência e revisões antes de concluir uma tendência.",
+      "question": "O movimento é pontual ou aparece em uma série de dados comparáveis?",
+      "topicEn": "Fiscal and activity",
+      "contextEn": "Activity and public accounts influence tax revenue, credit demand and risk perception. Compare real and nominal values, the reference period and revisions before calling a trend.",
+      "questionEn": "Is the move a one-off or does it show up in a comparable data series?",
+      "score": 9.06
+    },
+    {
+      "title": "Deputado federal José Rocha desaparece durante trilha no oeste da Bahia, diz assessoria",
+      "titleOriginal": "Deputado federal José Rocha desaparece durante trilha no oeste da Bahia, diz assessoria",
+      "url": "https://g1.globo.com/politica/noticia/2026/12/05/deputado-federal-jose-rocha-se-perde-na-bahia-diz-assessoria.ghtml",
+      "category": "Eleições",
+      "source": "G1 Política",
+      "publishedAt": "2026-12-06T01:50:23+00:00",
+      "language": "pt",
+      "description": "Deputado federal José Rocha (União Brasil) Reprodução/Redes Sociais O deputado federal José Rocha (União Brasil) desapareceu no sábado (5), durante uma trilha de quadriciclo em Coribe, no oeste da Bahia.",
+      "translationStatus": "original",
+      "summary": "Deputado federal José Rocha (União Brasil) Reprodução/Redes Sociais O deputado federal José Rocha (União Brasil) desapareceu no sábado (5), durante uma trilha de quadriciclo em Coribe, no oeste da Bahia.",
+      "topic": "Fiscal e atividade",
+      "context": "Atividade e contas públicas influenciam arrecadação, demanda por crédito e percepção de risco. Compare valores reais e nominais, o período de referência e revisões antes de concluir uma tendência.",
+      "question": "O movimento é pontual ou aparece em uma série de dados comparáveis?",
+      "topicEn": "Fiscal and activity",
+      "contextEn": "Activity and public accounts influence tax revenue, credit demand and risk perception. Compare real and nominal values, the reference period and revisions before calling a trend.",
+      "questionEn": "Is the move a one-off or does it show up in a comparable data series?",
+      "score": 8.79
+    },
+    {
+      "title": "Você precisa de uma conta bancária de backup? Por que milhões de pessoas já têm um",
+      "titleOriginal": "Do you need a back-up bank account? Why millions of people already have one",
+      "url": "https://www.bbc.co.uk/news/articles/c6174zezjlvzo",
+      "category": "Mundo",
+      "source": "BBC News",
+      "publishedAt": "2026-12-06T00:57:49+00:00",
+      "language": "en",
+      "description": "From putting money aside to making budgeting easier, there are plenty of reasons why people have more than one account.",
+      "summary": "Desde reservar dinheiro até facilitar o orçamento, há muitos motivos pelos quais as pessoas têm mais de uma conta.",
+      "translationStatus": "translated",
+      "topic": "Empresas e mercados",
+      "context": "Resultados, condições de financiamento e expectativas mudam a avaliação de empresas. Alta de uma ação não prova melhora estrutural; confronte a manchete com lucros, dívida e geração de caixa.",
+      "question": "O que mudou nos resultados ou nas expectativas, e em qual horizonte?",
+      "topicEn": "Companies and markets",
+      "contextEn": "Earnings, funding conditions and expectations change how companies are valued. A stock rising does not prove structural improvement; check the headline against profits, debt and cash generation.",
+      "questionEn": "What changed in results or expectations, and over which horizon?",
+      "score": 38.35
     },
     {
       "title": "Trump concede perdão a Billie Holiday, condenada por posse de drogas em 1947",
@@ -116,7 +249,7 @@
       "topicEn": "Elections and politics",
       "contextEn": "Political disputes and decisions sway the exchange rate, future rates and risk appetite. Polls measure intent, not results; markets react to the gap between expected and confirmed.",
       "questionEn": "What was already priced in and what does this story change in the electoral landscape or the government agenda?",
-      "score": 48.16
+      "score": 44.34
     },
     {
       "title": "Militares dos EUA executam atacante de Fort Hood com pelotão de fuzilamento",
@@ -135,26 +268,7 @@
       "topicEn": "Fiscal and activity",
       "contextEn": "Activity and public accounts influence tax revenue, credit demand and risk perception. Compare real and nominal values, the reference period and revisions before calling a trend.",
       "questionEn": "Is the move a one-off or does it show up in a comparable data series?",
-      "score": 10.59
-    },
-    {
-      "title": "Apollo resolve processo sobre suposto acordo fiscal para fundadores",
-      "titleOriginal": "Apollo settles lawsuit over alleged sweetheart tax deal for founders",
-      "url": "https://www.ft.com/content/39e3b81f-9a41-4e77-b1cf-cc75ca863a0a?syn-25a6b1a6=1",
-      "category": "Mercados",
-      "source": "Financial Times",
-      "publishedAt": "2026-12-05T21:31:08+00:00",
-      "language": "en",
-      "description": "Private capital titan will pay $58mn to end shareholder action that alleged $570mn windfall was improper",
-      "summary": "Titã do capital privado pagará US$ 58 milhões para encerrar a ação dos acionistas que alegava que o lucro inesperado de US$ 570 milhões era impróprio",
-      "translationStatus": "translated",
-      "topic": "Fiscal e atividade",
-      "context": "Atividade e contas públicas influenciam arrecadação, demanda por crédito e percepção de risco. Compare valores reais e nominais, o período de referência e revisões antes de concluir uma tendência.",
-      "question": "O movimento é pontual ou aparece em uma série de dados comparáveis?",
-      "topicEn": "Fiscal and activity",
-      "contextEn": "Activity and public accounts influence tax revenue, credit demand and risk perception. Compare real and nominal values, the reference period and revisions before calling a trend.",
-      "questionEn": "Is the move a one-off or does it show up in a comparable data series?",
-      "score": 40.45
+      "score": 6.77
     },
     {
       "title": "Execução de condenado por ataque a Fort Hood reacende debate sobre pena de morte",
@@ -173,7 +287,7 @@
       "topicEn": "Elections and politics",
       "contextEn": "Political disputes and decisions sway the exchange rate, future rates and risk appetite. Polls measure intent, not results; markets react to the gap between expected and confirmed.",
       "questionEn": "What was already priced in and what does this story change in the electoral landscape or the government agenda?",
-      "score": 47.33
+      "score": 43.51
     },
     {
       "title": "Tenho uma conta de investimento de $ 700.000. Meu consultor quer que eu venda meus fundos mútuos e comece a colher prejuízos fiscais. Isso é sábio?",
@@ -192,26 +306,7 @@
       "topicEn": "Fiscal and activity",
       "contextEn": "Activity and public accounts influence tax revenue, credit demand and risk perception. Compare real and nominal values, the reference period and revisions before calling a trend.",
       "questionEn": "Is the move a one-off or does it show up in a comparable data series?",
-      "score": 39.69
-    },
-    {
-      "title": "Saiba quais ministros já foram definidos por Lula para o 4º mandato",
-      "titleOriginal": "Saiba quais ministros já foram definidos por Lula para o 4º mandato",
-      "url": "https://www.poder360.com.br/poder-governo/saiba-quais-ministros-ja-foram-definidos-por-lula-para-o-4o-mandato/",
-      "category": "Eleições",
-      "source": "Poder360",
-      "publishedAt": "2026-12-05T19:59:58+00:00",
-      "language": "pt",
-      "description": "Geraldo Alckmin e Luiz Carlos Trabuco são os primeiros nomes anunciados; Camilo Santana e Rui Costa devem ser os próximos",
-      "translationStatus": "original",
-      "summary": "Geraldo Alckmin e Luiz Carlos Trabuco são os primeiros nomes anunciados; Camilo Santana e Rui Costa devem ser os próximos",
-      "topic": "Eleições e política",
-      "context": "Disputas e decisões políticas influenciam câmbio, juros futuros e apetite por risco. Sondagens medem intenção, não resultado; mercados reagem à diferença entre o esperado e o confirmado.",
-      "question": "O que já estava no preço e o que a notícia muda no cenário eleitoral ou na agenda do governo?",
-      "topicEn": "Elections and politics",
-      "contextEn": "Political disputes and decisions sway the exchange rate, future rates and risk appetite. Polls measure intent, not results; markets react to the gap between expected and confirmed.",
-      "questionEn": "What was already priced in and what does this story change in the electoral landscape or the government agenda?",
-      "score": 39.69
+      "score": 35.87
     },
     {
       "title": "Trump acaba de assinar uma lei para acelerar projetos energéticos. O que isso significa para consumidores e empresas",
@@ -230,7 +325,7 @@
       "topicEn": "Elections and politics",
       "contextEn": "Political disputes and decisions sway the exchange rate, future rates and risk appetite. Polls measure intent, not results; markets react to the gap between expected and confirmed.",
       "questionEn": "What was already priced in and what does this story change in the electoral landscape or the government agenda?",
-      "score": 38.17
+      "score": 34.36
     },
     {
       "title": "Minha esposa e eu temos US$ 4 milhões em um 401(k) tradicional após 50 anos de casamento. Como podemos evitar uma enorme conta fiscal?",
@@ -249,26 +344,7 @@
       "topicEn": "Fiscal and activity",
       "contextEn": "Activity and public accounts influence tax revenue, credit demand and risk perception. Compare real and nominal values, the reference period and revisions before calling a trend.",
       "questionEn": "Is the move a one-off or does it show up in a comparable data series?",
-      "score": 37.82
-    },
-    {
-      "title": "Eric Trump se junta ao fundo de hedge de Nova York visando ‘situações especiais’",
-      "titleOriginal": "Eric Trump joins New York hedge fund targeting ‘special situations’",
-      "url": "https://www.ft.com/content/015dc78a-f867-441e-8059-1148447c826e?syn-25a6b1a6=1",
-      "category": "Mercados",
-      "source": "Financial Times",
-      "publishedAt": "2026-12-05T15:37:42+00:00",
-      "language": "en",
-      "description": "American Ventures Global X hopes to eventually manage $1bn across its various strategies",
-      "summary": "American Ventures Global X espera eventualmente administrar US$ 1 bilhão em suas diversas estratégias",
-      "translationStatus": "translated",
-      "topic": "Eleições e política",
-      "context": "Disputas e decisões políticas influenciam câmbio, juros futuros e apetite por risco. Sondagens medem intenção, não resultado; mercados reagem à diferença entre o esperado e o confirmado.",
-      "question": "O que já estava no preço e o que a notícia muda no cenário eleitoral ou na agenda do governo?",
-      "topicEn": "Elections and politics",
-      "contextEn": "Political disputes and decisions sway the exchange rate, future rates and risk appetite. Polls measure intent, not results; markets react to the gap between expected and confirmed.",
-      "questionEn": "What was already priced in and what does this story change in the electoral landscape or the government agenda?",
-      "score": 37.5
+      "score": 34.0
     },
     {
       "title": "Bitcoin é negociado abaixo de US$ 41.000, cortado pela metade em um mês devido a temores de criptografia de IA",
@@ -287,7 +363,7 @@
       "topicEn": "Trade and geopolitics",
       "contextEn": "Conflicts and trade barriers can alter supply chains, freight and capital flows. A political risk only becomes an economic effect through its duration, scale and exposure.",
       "questionEn": "What is the concrete economic channel: energy, trade, currency or financing?",
-      "score": 37.38
+      "score": 33.57
     },
     {
       "title": "Trump nomeia Michael Waltz como secretário de imprensa da Casa Branca",
@@ -306,7 +382,7 @@
       "topicEn": "Elections and politics",
       "contextEn": "Political disputes and decisions sway the exchange rate, future rates and risk appetite. Polls measure intent, not results; markets react to the gap between expected and confirmed.",
       "questionEn": "What was already priced in and what does this story change in the electoral landscape or the government agenda?",
-      "score": 37.19
+      "score": 33.38
     },
     {
       "title": "Justiça mantém bloqueio de bens de ex-presidente e ex-diretores do BRB",
@@ -325,7 +401,7 @@
       "topicEn": "Elections and politics",
       "contextEn": "Political disputes and decisions sway the exchange rate, future rates and risk appetite. Polls measure intent, not results; markets react to the gap between expected and confirmed.",
       "questionEn": "What was already priced in and what does this story change in the electoral landscape or the government agenda?",
-      "score": 43.45
+      "score": 39.64
     },
     {
       "title": "Cansado da chicotada da IA? Em vez disso, compre essas 4 ações 'ponto de estrangulamento', de acordo com um gestor de fundos.",
@@ -344,7 +420,7 @@
       "topicEn": "Companies and markets",
       "contextEn": "Earnings, funding conditions and expectations change how companies are valued. A stock rising does not prove structural improvement; check the headline against profits, debt and cash generation.",
       "questionEn": "What changed in results or expectations, and over which horizon?",
-      "score": 36.44
+      "score": 32.63
     },
     {
       "title": "Veja o que está por vir para a Berkshire Hathaway após o falecimento de Warren Buffett, lendário investidor e fã da MarketWatch",
@@ -363,7 +439,7 @@
       "topicEn": "Companies and markets",
       "contextEn": "Earnings, funding conditions and expectations change how companies are valued. A stock rising does not prove structural improvement; check the headline against profits, debt and cash generation.",
       "questionEn": "What changed in results or expectations, and over which horizon?",
-      "score": 36.39
+      "score": 32.57
     },
     {
       "title": "Choques de preços em série devem levar inflação a pico em quatro anos",
@@ -382,26 +458,7 @@
       "topicEn": "Rates and inflation",
       "contextEn": "Rates change the cost of credit and the discount rate used to value investments. Inflation and expectations steer central banks; asset reactions depend on what was already priced in.",
       "questionEn": "Did the data shift expectations for the next rates or merely confirm what was expected?",
-      "score": 43.24
-    },
-    {
-      "title": "A IA está mudando o mercado de trabalho – mesmo que não esteja matando empregos",
-      "titleOriginal": "AI is changing the labor market — even if it’s not killing jobs",
-      "url": "https://www.cnbc.com/2026/12/05/ai-job-market-hiring-workplace-changes.html",
-      "category": "Mercados",
-      "source": "CNBC",
-      "publishedAt": "2026-12-05T13:00:01+00:00",
-      "language": "en",
-      "description": "AI has not caused massive U.S. job losses, but data shows it is changing hiring, job hunting and how employees spend their time.",
-      "summary": "A IA não causou perdas massivas de empregos nos EUA, mas os dados mostram que está a mudar as contratações, a procura de emprego e a forma como os funcionários gastam o seu tempo.",
-      "translationStatus": "translated",
-      "topic": "Fiscal e atividade",
-      "context": "Atividade e contas públicas influenciam arrecadação, demanda por crédito e percepção de risco. Compare valores reais e nominais, o período de referência e revisões antes de concluir uma tendência.",
-      "question": "O movimento é pontual ou aparece em uma série de dados comparáveis?",
-      "topicEn": "Fiscal and activity",
-      "contextEn": "Activity and public accounts influence tax revenue, credit demand and risk perception. Compare real and nominal values, the reference period and revisions before calling a trend.",
-      "questionEn": "Is the move a one-off or does it show up in a comparable data series?",
-      "score": 36.19
+      "score": 39.42
     },
     {
       "title": "Do Peru à Bahia, ferrovia Transoceânica poderá fortalecer exportações",
@@ -420,7 +477,7 @@
       "topicEn": "Companies and markets",
       "contextEn": "Earnings, funding conditions and expectations change how companies are valued. A stock rising does not prove structural improvement; check the headline against profits, debt and cash generation.",
       "questionEn": "What changed in results or expectations, and over which horizon?",
-      "score": 42.95
+      "score": 39.14
     },
     {
       "title": "Bitcoin (BTC) derrete mais 15%, se aproxima dos US$ 40 mil e liquidações superam os US$ 4 bilhões; veja o que mexe com as criptomoedas hoje (5)",
@@ -439,7 +496,7 @@
       "topicEn": "Companies and markets",
       "contextEn": "Earnings, funding conditions and expectations change how companies are valued. A stock rising does not prove structural improvement; check the headline against profits, debt and cash generation.",
       "questionEn": "What changed in results or expectations, and over which horizon?",
-      "score": 42.72
+      "score": 38.9
     },
     {
       "title": "CEO da Nvidia concorda em comparecer perante Comitê de Inteligência da Câmara",
@@ -458,7 +515,7 @@
       "topicEn": "Elections and politics",
       "contextEn": "Political disputes and decisions sway the exchange rate, future rates and risk appetite. Polls measure intent, not results; markets react to the gap between expected and confirmed.",
       "questionEn": "What was already priced in and what does this story change in the electoral landscape or the government agenda?",
-      "score": 42.56
+      "score": 38.74
     },
     {
       "title": "Ibovespa cai 3,6% na primeira semana de dezembro e apenas seis ações têm saldo positivo; confira os principais destaques",
@@ -477,7 +534,45 @@
       "topicEn": "Companies and markets",
       "contextEn": "Earnings, funding conditions and expectations change how companies are valued. A stock rising does not prove structural improvement; check the headline against profits, debt and cash generation.",
       "questionEn": "What changed in results or expectations, and over which horizon?",
-      "score": 42.44
+      "score": 38.62
+    },
+    {
+      "title": "Mantenha a IA sob controle humano ou corre o risco de extinção, alerta investidor Antrópico",
+      "titleOriginal": "Keep AI under human control or risk extinction, Anthropic investor warns",
+      "url": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o",
+      "category": "Mundo",
+      "source": "BBC News",
+      "publishedAt": "2026-12-05T10:59:40+00:00",
+      "language": "en",
+      "description": "Billionaire Jaan Tallinn tells the BBC if governments do not act on Artifical Intelligence he expects \"human extinction in the next few years\".",
+      "summary": "O bilionário Jaan Tallinn disse à BBC que se os governos não agirem com base na Inteligência Artificial ele espera “a extinção humana nos próximos anos”.",
+      "translationStatus": "translated",
+      "topic": "Fiscal e atividade",
+      "context": "Atividade e contas públicas influenciam arrecadação, demanda por crédito e percepção de risco. Compare valores reais e nominais, o período de referência e revisões antes de concluir uma tendência.",
+      "question": "O movimento é pontual ou aparece em uma série de dados comparáveis?",
+      "topicEn": "Fiscal and activity",
+      "contextEn": "Activity and public accounts influence tax revenue, credit demand and risk perception. Compare real and nominal values, the reference period and revisions before calling a trend.",
+      "questionEn": "Is the move a one-off or does it show up in a comparable data series?",
+      "score": 1.37
+    },
+    {
+      "title": "Chefe de espionagem do Reino Unido alerta sobre o uso russo de IA para “guerra cognitiva”",
+      "titleOriginal": "UK spy chief warns over Russian use of AI for ‘cognitive warfare’",
+      "url": "https://www.ft.com/content/36fc68fb-4170-4901-a3bd-0bdb3a97143a?syn-25a6b1a6=1",
+      "category": "Mercados",
+      "source": "Financial Times",
+      "publishedAt": "2026-12-05T09:50:43+00:00",
+      "language": "en",
+      "description": "Britain and allies should prepare for intensification of Moscow’s efforts to sow division, MI6 head says",
+      "summary": "A Grã-Bretanha e os aliados devem se preparar para a intensificação dos esforços de Moscou para semear a divisão, diz o chefe do MI6",
+      "translationStatus": "translated",
+      "topic": "Comércio e geopolítica",
+      "context": "Conflitos e barreiras comerciais podem alterar cadeias de suprimentos, fretes e fluxos de capital. Um risco político só se traduz em efeito econômico conforme sua duração, escala e exposição dos países.",
+      "question": "Qual é o canal econômico concreto: energia, comércio, moeda ou financiamento?",
+      "topicEn": "Trade and geopolitics",
+      "contextEn": "Conflicts and trade barriers can alter supply chains, freight and capital flows. A political risk only becomes an economic effect through its duration, scale and exposure.",
+      "questionEn": "What is the concrete economic channel: energy, trade, currency or financing?",
+      "score": 30.79
     },
     {
       "title": "Incêndio em túnel de rodovia na China deixa 26 mortos, segundo a mídia estatal",
@@ -496,14 +591,14 @@
       "topicEn": "Trade and geopolitics",
       "contextEn": "Conflicts and trade barriers can alter supply chains, freight and capital flows. A political risk only becomes an economic effect through its duration, scale and exposure.",
       "questionEn": "What is the concrete economic channel: energy, trade, currency or financing?",
-      "score": 32.73
+      "score": 30.0
     },
     {
       "title": "Fim da escala 6x1: veja o que muda para telemarketing, motoristas e outras profissões",
       "titleOriginal": "Fim da escala 6x1: veja o que muda para telemarketing, motoristas e outras profissões",
       "url": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/05/fim-da-escala-6x1-veja-o-que-muda-para-telemarketing-motoristas-e-outras-profissoes.ghtml",
-      "category": "Brasil",
-      "source": "G1 Economia",
+      "category": "Eleições",
+      "source": "G1 Política",
       "publishedAt": "2026-12-05T06:00:01+00:00",
       "language": "pt",
       "description": "Fim da escala 6x1: veja o que muda para telemarketing, motoristas e outras profissões Divulgação/Prefeitura de Mogi das Cruzes O Ministério do Trabalho e Emprego publicou na quinta-feira (3) uma",
@@ -515,7 +610,7 @@
       "topicEn": "Companies and markets",
       "contextEn": "Earnings, funding conditions and expectations change how companies are valued. A stock rising does not prove structural improvement; check the headline against profits, debt and cash generation.",
       "questionEn": "What changed in results or expectations, and over which horizon?",
-      "score": 39.69
+      "score": 30.0
     },
     {
       "title": "Lula 4: veja quais são os nomes confirmados e cotados para próximo mandato",
@@ -534,37 +629,18 @@
       "topicEn": "Elections and politics",
       "contextEn": "Political disputes and decisions sway the exchange rate, future rates and risk appetite. Polls measure intent, not results; markets react to the gap between expected and confirmed.",
       "questionEn": "What was already priced in and what does this story change in the electoral landscape or the government agenda?",
-      "score": 31.19
+      "score": 30.0
     },
     {
-      "title": "Trump defende Jensen Huang um dia após o CEO da Nvidia ser interrogado no Congresso",
-      "titleOriginal": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
-      "url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do",
+      "title": "Warren Buffett ganhou bilhões – aqui está o que você pode aprender com sua abordagem ao dinheiro",
+      "titleOriginal": "Warren Buffett made billions - here's what you can learn from his approach to money",
+      "url": "https://www.bbc.co.uk/news/articles/ck879lwz3xl9o",
       "category": "Mundo",
       "source": "BBC News",
-      "publishedAt": "2026-12-05T02:34:15+00:00",
+      "publishedAt": "2026-12-05T01:32:28+00:00",
       "language": "en",
-      "description": "The US president called chips \"the most powerful weapon in the world\" and said Huang must be protected.",
-      "summary": "O presidente dos Estados Unidos chamou os chips de \"a arma mais poderosa do mundo\" e disse que Huang deve ser protegido.",
-      "translationStatus": "translated",
-      "topic": "Eleições e política",
-      "context": "Disputas e decisões políticas influenciam câmbio, juros futuros e apetite por risco. Sondagens medem intenção, não resultado; mercados reagem à diferença entre o esperado e o confirmado.",
-      "question": "O que já estava no preço e o que a notícia muda no cenário eleitoral ou na agenda do governo?",
-      "topicEn": "Elections and politics",
-      "contextEn": "Political disputes and decisions sway the exchange rate, future rates and risk appetite. Polls measure intent, not results; markets react to the gap between expected and confirmed.",
-      "questionEn": "What was already priced in and what does this story change in the electoral landscape or the government agenda?",
-      "score": 30.97
-    },
-    {
-      "title": "As maiores revelações da semana de Jensen Huang em Washington",
-      "titleOriginal": "The biggest revelations of Jensen Huang's week in Washington",
-      "url": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo",
-      "category": "Mundo",
-      "source": "BBC News",
-      "publishedAt": "2026-12-05T02:08:26+00:00",
-      "language": "en",
-      "description": "The Nvidia boss was questioned for many hours by lawmakers in public and private hearings.",
-      "summary": "O chefe da Nvidia foi interrogado por muitas horas pelos legisladores em audiências públicas e privadas.",
+      "description": "Experts say there are things ordinary people can learn from Buffett's approach to money - even if you're not a professional investor.",
+      "summary": "Os especialistas dizem que há coisas que as pessoas comuns podem aprender com a abordagem de Buffett ao dinheiro – mesmo que você não seja um investidor profissional.",
       "translationStatus": "translated",
       "topic": "Fiscal e atividade",
       "context": "Atividade e contas públicas influenciam arrecadação, demanda por crédito e percepção de risco. Compare valores reais e nominais, o período de referência e revisões antes de concluir uma tendência.",
@@ -572,7 +648,7 @@
       "topicEn": "Fiscal and activity",
       "contextEn": "Activity and public accounts influence tax revenue, credit demand and risk perception. Compare real and nominal values, the reference period and revisions before calling a trend.",
       "questionEn": "Is the move a one-off or does it show up in a comparable data series?",
-      "score": 0.76
+      "score": 0.0
     },
     {
       "title": "TSE aprova contas da campanha eleitoral da chapa de Lula e Alckmin",
@@ -594,22 +670,22 @@
       "score": 30.0
     },
     {
-      "title": "Comunicado conjunto do Mercosul não inclui divergência entre Lula e Milei sobre negociações fora do bloco",
-      "titleOriginal": "Comunicado conjunto do Mercosul não inclui divergência entre Lula e Milei sobre negociações fora do bloco",
-      "url": "https://g1.globo.com/mundo/noticia/2026/12/04/comunicado-conjunto-do-mercosul-deixa-de-fora-divergencia-entre-lula-e-milei-sobre-negociacoes-fora-do-bloco.ghtml",
+      "title": "42 candidatos responderam à Justiça Eleitoral por suspeita de ligação com organizações criminosas e 6 foram eleitos; saiba quem são",
+      "titleOriginal": "42 candidatos responderam à Justiça Eleitoral por suspeita de ligação com organizações criminosas e 6 foram eleitos; saiba quem são",
+      "url": "https://g1.globo.com/politica/noticia/2026/12/04/justica-eleitoral-suspeita-crime-organizado.ghtml",
       "category": "Eleições",
       "source": "G1 Política",
-      "publishedAt": "2026-12-04T22:18:27+00:00",
+      "publishedAt": "2026-12-04T22:40:00+00:00",
       "language": "pt",
-      "description": "Javier Milei fala em cúpula do Mercosul REUTERS A cúpula do Mercosul acabou nesta sexta-feira (4) sem apontar uma conclusão sobre o tema que dominou o encontro: a possibilidade de",
+      "description": "Milícia, facção e corrupção: candidatos responderam ação por envolvimento com o crime Quarenta e dois candidatos que disputaram as eleições deste ano foram acionados na Justiça Eleitoral por envolvimento com",
       "translationStatus": "original",
-      "summary": "Javier Milei fala em cúpula do Mercosul REUTERS A cúpula do Mercosul acabou nesta sexta-feira (4) sem apontar uma conclusão sobre o tema que dominou o encontro: a possibilidade de",
-      "topic": "Empresas e mercados",
-      "context": "Resultados, condições de financiamento e expectativas mudam a avaliação de empresas. Alta de uma ação não prova melhora estrutural; confronte a manchete com lucros, dívida e geração de caixa.",
-      "question": "O que mudou nos resultados ou nas expectativas, e em qual horizonte?",
-      "topicEn": "Companies and markets",
-      "contextEn": "Earnings, funding conditions and expectations change how companies are valued. A stock rising does not prove structural improvement; check the headline against profits, debt and cash generation.",
-      "questionEn": "What changed in results or expectations, and over which horizon?",
+      "summary": "Milícia, facção e corrupção: candidatos responderam ação por envolvimento com o crime Quarenta e dois candidatos que disputaram as eleições deste ano foram acionados na Justiça Eleitoral por envolvimento com",
+      "topic": "Eleições e política",
+      "context": "Disputas e decisões políticas influenciam câmbio, juros futuros e apetite por risco. Sondagens medem intenção, não resultado; mercados reagem à diferença entre o esperado e o confirmado.",
+      "question": "O que já estava no preço e o que a notícia muda no cenário eleitoral ou na agenda do governo?",
+      "topicEn": "Elections and politics",
+      "contextEn": "Political disputes and decisions sway the exchange rate, future rates and risk appetite. Polls measure intent, not results; markets react to the gap between expected and confirmed.",
+      "questionEn": "What was already priced in and what does this story change in the electoral landscape or the government agenda?",
       "score": 30.0
     },
     {
@@ -651,25 +727,6 @@
       "score": 30.0
     },
     {
-      "title": "Wall Street lançará negociação de ações durante toda a noite",
-      "titleOriginal": "Wall Street to launch all-night share trading",
-      "url": "https://www.bbc.co.uk/news/articles/c94gnlype6g8o",
-      "category": "Mundo",
-      "source": "BBC News",
-      "publishedAt": "2026-12-04T13:26:00+00:00",
-      "language": "en",
-      "description": "Round the clock trading will kick off this Sunday for five US stock exchanges, including the tech-heavy Nasdaq.",
-      "summary": "As negociações 24 horas por dia começarão neste domingo em cinco bolsas de valores dos EUA, incluindo a Nasdaq, de alta tecnologia.",
-      "translationStatus": "translated",
-      "topic": "Fiscal e atividade",
-      "context": "Atividade e contas públicas influenciam arrecadação, demanda por crédito e percepção de risco. Compare valores reais e nominais, o período de referência e revisões antes de concluir uma tendência.",
-      "question": "O movimento é pontual ou aparece em uma série de dados comparáveis?",
-      "topicEn": "Fiscal and activity",
-      "contextEn": "Activity and public accounts influence tax revenue, credit demand and risk perception. Compare real and nominal values, the reference period and revisions before calling a trend.",
-      "questionEn": "Is the move a one-off or does it show up in a comparable data series?",
-      "score": 0.0
-    },
-    {
       "title": "OCDE atualiza perspectiva de crescimento do Reino Unido, mas diz que riscos de inflação permanecem",
       "titleOriginal": "OECD upgrades UK growth outlook but says inflation risks remain",
       "url": "https://www.bbc.co.uk/news/articles/ckj05n9p4v3mo",
@@ -687,63 +744,6 @@
       "contextEn": "Rates change the cost of credit and the discount rate used to value investments. Inflation and expectations steer central banks; asset reactions depend on what was already priced in.",
       "questionEn": "Did the data shift expectations for the next rates or merely confirm what was expected?",
       "score": 30.0
-    },
-    {
-      "title": "Cibercrime provoca perdas de até R$ 57,8 bilhões no PIB brasileiro",
-      "titleOriginal": "Cibercrime provoca perdas de até R$ 57,8 bilhões no PIB brasileiro",
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/cibercrime-provoca-perdas-de-ate-r-578-bilhoes-no-pib-brasileiro",
-      "category": "Brasil",
-      "source": "Agência Brasil",
-      "publishedAt": "2026-12-04T11:02:00+00:00",
-      "language": "pt",
-      "description": "O mau uso da tecnologia provoca prejuízo considerável na economia real. Os crimes digitais provocaram perdas de até R$ 57,8 bilhões à economia brasileira em 12 meses, considerando os prejuízos",
-      "translationStatus": "original",
-      "summary": "O mau uso da tecnologia provoca prejuízo considerável na economia real. Os crimes digitais provocaram perdas de até R$ 57,8 bilhões à economia brasileira em 12 meses, considerando os prejuízos",
-      "topic": "Fiscal e atividade",
-      "context": "Atividade e contas públicas influenciam arrecadação, demanda por crédito e percepção de risco. Compare valores reais e nominais, o período de referência e revisões antes de concluir uma tendência.",
-      "question": "O movimento é pontual ou aparece em uma série de dados comparáveis?",
-      "topicEn": "Fiscal and activity",
-      "contextEn": "Activity and public accounts influence tax revenue, credit demand and risk perception. Compare real and nominal values, the reference period and revisions before calling a trend.",
-      "questionEn": "Is the move a one-off or does it show up in a comparable data series?",
-      "score": 37.0
-    },
-    {
-      "title": "Número de bilionários atinge recorde histórico, afirma gigante bancário",
-      "titleOriginal": "Number of billionaires hits record high, banking giant says",
-      "url": "https://www.bbc.co.uk/news/articles/cm742wxl49p1o",
-      "category": "Mundo",
-      "source": "BBC News",
-      "publishedAt": "2026-12-04T01:51:56+00:00",
-      "language": "en",
-      "description": "The combined wealth of the world's billionaires now totals almost $20tn, according to Swiss bank UBS.",
-      "summary": "A riqueza combinada dos bilionários do mundo agora totaliza quase US$ 20 trilhões, de acordo com o banco suíço UBS.",
-      "translationStatus": "translated",
-      "topic": "Empresas e mercados",
-      "context": "Resultados, condições de financiamento e expectativas mudam a avaliação de empresas. Alta de uma ação não prova melhora estrutural; confronte a manchete com lucros, dívida e geração de caixa.",
-      "question": "O que mudou nos resultados ou nas expectativas, e em qual horizonte?",
-      "topicEn": "Companies and markets",
-      "contextEn": "Earnings, funding conditions and expectations change how companies are valued. A stock rising does not prove structural improvement; check the headline against profits, debt and cash generation.",
-      "questionEn": "What changed in results or expectations, and over which horizon?",
-      "score": 30.0
-    },
-    {
-      "title": "Por que as pessoas veem comentários totalmente diferentes nas redes sociais",
-      "titleOriginal": "Why people see totally different social media comments",
-      "url": "https://www.bbc.co.uk/news/articles/cwn70dlxn31vo",
-      "category": "Mundo",
-      "source": "BBC News",
-      "publishedAt": "2026-12-04T00:14:54+00:00",
-      "language": "en",
-      "description": "Why do Facebook and Instagram show different comments to different people and does it matter?",
-      "summary": "Por que o Facebook e o Instagram mostram comentários diferentes para pessoas diferentes e isso importa?",
-      "translationStatus": "translated",
-      "topic": "Fiscal e atividade",
-      "context": "Atividade e contas públicas influenciam arrecadação, demanda por crédito e percepção de risco. Compare valores reais e nominais, o período de referência e revisões antes de concluir uma tendência.",
-      "question": "O movimento é pontual ou aparece em uma série de dados comparáveis?",
-      "topicEn": "Fiscal and activity",
-      "contextEn": "Activity and public accounts influence tax revenue, credit demand and risk perception. Compare real and nominal values, the reference period and revisions before calling a trend.",
-      "questionEn": "Is the move a one-off or does it show up in a comparable data series?",
-      "score": 0.0
     },
     {
       "title": "Câmara aprova projeto para regular concorrência em mercados digitais",
@@ -766,10 +766,10 @@
     }
   ],
   "briefing": [
-    "https://www.poder360.com.br/poder-gente/bolsonaro-seguira-com-medicacao-oral-e-fisioterapia-em-casa/",
+    "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo",
+    "https://g1.globo.com/tecnologia/noticia/2026/12/06/china-tenta-proibir-que-pessoas-se-apaixonem-por-robos.ghtml",
+    "https://www.ft.com/content/523d684d-0aca-409b-9ba6-5f8623f189f1?syn-25a6b1a6=1",
     "https://www.infomoney.com.br/mercados/trump-perdao-postumo-billie-holiday/",
-    "https://www.cnbc.com/2026/12/05/bitcoin-ai-encryption-quantum-risk.html",
-    "https://www.marketwatch.com/story/tired-of-ai-whiplash-buy-these-4-chokepoint-stocks-instead-according-to-one-fund-manager-49d48298?mod=mw_rss_topstories",
     "https://www.moneytimes.com.br/choques-de-precos-em-serie-devem-levar-inflacao-a-pico-em-quatro-anos-rens/"
   ],
   "indicators": [
@@ -781,7 +781,7 @@
       "referenceDate": "06/12/2026",
       "source": "Banco Central · SGS",
       "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.432/dados/ultimos/10?formato=json",
-      "checkedAt": "2026-12-06T00:37:43.860998+00:00",
+      "checkedAt": "2026-12-06T08:15:39.871940+00:00",
       "status": "ok"
     },
     {
@@ -792,7 +792,7 @@
       "referenceDate": "04/12/2026",
       "source": "Banco Central · SGS",
       "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.1/dados/ultimos/10?formato=json",
-      "checkedAt": "2026-12-06T00:37:43.939875+00:00",
+      "checkedAt": "2026-12-06T08:15:39.741954+00:00",
       "status": "ok"
     },
     {
@@ -803,7 +803,7 @@
       "referenceDate": "01/10/2026",
       "source": "Banco Central · SGS",
       "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.433/dados/ultimos/10?formato=json",
-      "checkedAt": "2026-12-06T00:37:43.865715+00:00",
+      "checkedAt": "2026-12-06T08:15:39.752561+00:00",
       "status": "ok"
     },
     {
@@ -814,7 +814,7 @@
       "referenceDate": "01/10/2026",
       "source": "Banco Central · SGS",
       "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.13522/dados/ultimos/10?formato=json",
-      "checkedAt": "2026-12-06T00:37:43.865051+00:00",
+      "checkedAt": "2026-12-06T08:15:39.741618+00:00",
       "status": "ok"
     }
   ],
@@ -893,7 +893,7 @@
         "url": "https://www.bls.gov/schedule/"
       }
     ],
-    "checkedAt": "2026-12-06T00:37:44.153134+00:00"
+    "checkedAt": "2026-12-06T08:15:40.121785+00:00"
   },
   "method": "Seleção automática por atualidade, relevância temática e diversidade; resumo extraído da descrição RSS, com tradução automática quando disponível. Contexto educativo por tema, sem previsão de preços."
 }
