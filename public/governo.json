@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T11:45:17.730102+00:00",
+  "updatedAt": "2026-12-12T04:36:04.941989+00:00",
   "charts": [
     {
       "id": "selic",
@@ -363,6 +363,10 @@
         {
           "date": "2026-10-01",
           "value": 4.63
+        },
+        {
+          "date": "2026-11-01",
+          "value": 4.82
         }
       ],
       "source": "Banco Central · SGS"
@@ -377,10 +381,6 @@
       "mode": "bars",
       "status": "ok",
       "series": [
-        {
-          "date": "2023-11-01",
-          "value": 0.28
-        },
         {
           "date": "2023-12-01",
           "value": 0.56
@@ -520,6 +520,10 @@
         {
           "date": "2026-10-01",
           "value": 0.14
+        },
+        {
+          "date": "2026-11-01",
+          "value": 0.36
         }
       ],
       "source": "Banco Central · SGS"
