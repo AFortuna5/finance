@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T05:58:06.078719+00:00",
+  "updatedAt": "2026-12-18T12:29:36.683974+00:00",
   "charts": [
     {
       "id": "selic",
@@ -1343,13 +1343,6 @@
       "value": "R$2,13 tri",
       "hint": "O que entra no caixa, sem juros",
       "hintEn": "What flows into the till, before interest"
-    },
-    {
-      "label": "Despesa primária total",
-      "labelEn": "Total primary spending",
-      "value": "R$2,17 tri",
-      "hint": "O que sai do caixa, sem juros",
-      "hintEn": "What flows out of the till, before interest"
     }
   ],
   "sources": [
