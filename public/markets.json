@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T20:27:15.374473+00:00",
+  "updatedAt": "2026-12-19T23:24:09.319137+00:00",
   "elections": [
     {
       "date": "2026-10-04",
@@ -1810,23 +1810,23 @@
         },
         {
           "date": "2026-12-18",
-          "value": 46970.9492
+          "value": 47074.0703
         }
       ],
-      "last": 46970.9492,
+      "last": 47074.0703,
       "lastDate": "2026-12-18",
-      "changeFirstRound": -45.25,
-      "changeSecondRound": -41.29,
-      "change30d": -20.12,
+      "changeFirstRound": -45.13,
+      "changeSecondRound": -41.16,
+      "change30d": -19.94,
       "source": "Yahoo Finance",
       "status": "ok",
       "signals": {
         "rating": -0.26666666666666666,
         "ratingMA": -0.5333333333333333,
         "ratingOsc": 0,
-        "rsi": 37.6003475391629,
-        "ema50": 57855.59737660464,
-        "ema200": 69415.17819669547,
+        "rsi": 37.96454009480241,
+        "ema50": 57860.1609060164,
+        "ema200": 69416.33610714323,
         "volatility": 3.8770210975010064,
         "source": "TradingView"
       }
