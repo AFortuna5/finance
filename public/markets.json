@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T06:57:51.352933+00:00",
+  "updatedAt": "2026-12-22T14:54:21.468465+00:00",
   "elections": [
     {
       "date": "2026-10-04",
@@ -21,10 +21,6 @@
       "board": "B3 · Brasil",
       "boardEn": "B3 · Brazil",
       "series": [
-        {
-          "date": "2026-09-21",
-          "value": 186596.0
-        },
         {
           "date": "2026-09-22",
           "value": 187423.0
@@ -272,23 +268,27 @@
         {
           "date": "2026-12-21",
           "value": 167388.0
+        },
+        {
+          "date": "2026-12-22",
+          "value": 165481.7031
         }
       ],
-      "last": 167388.0,
-      "lastDate": "2026-12-21",
-      "changeFirstRound": -12.87,
-      "changeSecondRound": -18.38,
-      "change30d": 0.61,
+      "last": 165481.7031,
+      "lastDate": "2026-12-22",
+      "changeFirstRound": -13.86,
+      "changeSecondRound": -19.31,
+      "change30d": -0.54,
       "source": "Yahoo Finance",
       "status": "ok",
       "signals": {
-        "rating": -0.1590909090909091,
-        "ratingMA": -0.5,
-        "ratingOsc": 0.18181818181818182,
-        "rsi": 45.45480519273432,
-        "ema50": 173319.86394237448,
-        "ema200": 174987.61492494764,
-        "volatility": 1.6493186123291725,
+        "rating": -0.4383116883116883,
+        "ratingMA": -0.7857142857142857,
+        "ratingOsc": -0.09090909090909091,
+        "rsi": 41.92296913660079,
+        "ema50": 173012.485356399,
+        "ema200": 174893.02880629146,
+        "volatility": 1.488571891962351,
         "source": "TradingView"
       }
     },
@@ -562,24 +562,24 @@
         },
         {
           "date": "2026-12-21",
-          "value": 5.6419
+          "value": 5.6508
         }
       ],
-      "last": 5.6419,
+      "last": 5.6508,
       "lastDate": "2026-12-21",
-      "changeFirstRound": 8.02,
-      "changeSecondRound": 13.74,
-      "change30d": -5.15,
+      "changeFirstRound": 8.19,
+      "changeSecondRound": 13.92,
+      "change30d": -5.0,
       "source": "Yahoo Finance",
       "status": "ok",
       "signals": {
         "rating": -0.0551948051948052,
         "ratingMA": 0.07142857142857142,
         "ratingOsc": -0.18181818181818182,
-        "rsi": 47.71502968771788,
-        "ema50": 5.570299844552847,
-        "ema200": 5.330499874666172,
-        "volatility": 0.005317640385693789,
+        "rsi": 48.35296820568192,
+        "ema50": 5.570566511219513,
+        "ema200": 5.330567536357714,
+        "volatility": 0.6753403289846855,
         "source": "TradingView"
       }
     },
@@ -853,24 +853,24 @@
         },
         {
           "date": "2026-12-21",
-          "value": 6.0287
+          "value": 6.0439
         }
       ],
-      "last": 6.0287,
+      "last": 6.0439,
       "lastDate": "2026-12-21",
-      "changeFirstRound": 2.67,
-      "changeSecondRound": 8.9,
-      "change30d": -7.58,
+      "changeFirstRound": 2.93,
+      "changeSecondRound": 9.17,
+      "change30d": -7.35,
       "source": "Yahoo Finance",
       "status": "ok",
       "signals": {
-        "rating": -0.2694805194805195,
-        "ratingMA": -0.35714285714285715,
-        "ratingOsc": -0.18181818181818182,
-        "rsi": 38.29539666856313,
-        "ema50": 6.10732242061684,
-        "ema200": 6.023839829134903,
-        "volatility": 0.25060992813636396,
+        "rating": -0.10714285714285714,
+        "ratingMA": -0.21428571428571427,
+        "ratingOsc": 0,
+        "rsi": 39.51759908877693,
+        "ema50": 6.107812616695272,
+        "ema200": 6.023964207244355,
+        "volatility": 0.7568087896038422,
         "source": "TradingView"
       }
     },
@@ -1137,23 +1137,27 @@
         {
           "date": "2026-12-21",
           "value": 7349.1602
+        },
+        {
+          "date": "2026-12-22",
+          "value": 7304.98
         }
       ],
-      "last": 7349.1602,
-      "lastDate": "2026-12-21",
-      "changeFirstRound": -4.84,
-      "changeSecondRound": -3.6,
-      "change30d": 6.35,
+      "last": 7304.98,
+      "lastDate": "2026-12-22",
+      "changeFirstRound": -5.41,
+      "changeSecondRound": -4.18,
+      "change30d": 5.71,
       "source": "Yahoo Finance",
       "status": "ok",
       "signals": {
-        "rating": 0.22424242424242424,
-        "ratingMA": 0.26666666666666666,
-        "ratingOsc": 0.18181818181818182,
-        "rsi": 53.85250883501683,
-        "ema50": 7363.940431934996,
-        "ema200": 7333.34122454908,
-        "volatility": 0.8930353086534513,
+        "rating": -0.045454545454545456,
+        "ratingMA": 0,
+        "ratingOsc": -0.09090909090909091,
+        "rsi": 51.889204583978064,
+        "ema50": 7361.683944408133,
+        "ema200": 7333.07315266302,
+        "volatility": 0.6446099678311238,
         "source": "TradingView"
       }
     },
@@ -1420,23 +1424,27 @@
         {
           "date": "2026-12-21",
           "value": 25017.2793
+        },
+        {
+          "date": "2026-12-22",
+          "value": 24701.8984
         }
       ],
-      "last": 25017.2793,
-      "lastDate": "2026-12-21",
-      "changeFirstRound": -7.99,
-      "changeSecondRound": -3.61,
-      "change30d": 10.61,
+      "last": 24701.8984,
+      "lastDate": "2026-12-22",
+      "changeFirstRound": -9.15,
+      "changeSecondRound": -4.83,
+      "change30d": 9.21,
       "source": "Yahoo Finance",
       "status": "ok",
       "signals": {
-        "rating": 0.31212121212121213,
-        "ratingMA": 0.5333333333333333,
-        "ratingOsc": 0.09090909090909091,
-        "rsi": 56.474899104157934,
-        "ema50": 27626.45699778364,
-        "ema200": 27818.7508828727,
-        "volatility": 1.2870449735129685,
+        "rating": 0,
+        "ratingMA": 0,
+        "ratingOsc": 0,
+        "rsi": 53.14929799378661,
+        "ema50": 27622.092444929378,
+        "ema200": 27815.73008702322,
+        "volatility": 1.5779584970470295,
         "source": "TradingView"
       }
     },
@@ -1809,24 +1817,28 @@
           "value": 46406.3281
         },
         {
+          "date": "2026-12-20",
+          "value": 44984.3203
+        },
+        {
           "date": "2026-12-21",
-          "value": 44818.0898
+          "value": 45323.5508
         }
       ],
-      "last": 44818.0898,
+      "last": 45323.5508,
       "lastDate": "2026-12-21",
-      "changeFirstRound": -47.76,
-      "changeSecondRound": -43.98,
-      "change30d": -26.78,
+      "changeFirstRound": -47.17,
+      "changeSecondRound": -43.35,
+      "change30d": -25.96,
       "source": "Yahoo Finance",
       "status": "ok",
       "signals": {
         "rating": -0.4666666666666667,
         "ratingMA": -0.9333333333333333,
         "ratingOsc": 0,
-        "rsi": 33.56923335077353,
-        "ema50": 56446.91538371944,
-        "ema200": 68705.90757068264,
+        "rsi": 35.229524590464976,
+        "ema50": 56467.88832489591,
+        "ema200": 68711.22906321994,
         "volatility": 2.8683761373856407,
         "source": "TradingView"
       }
@@ -2097,24 +2109,24 @@
         },
         {
           "date": "2026-12-22",
-          "value": 3610.6001
+          "value": 3621.5
         }
       ],
-      "last": 3610.6001,
+      "last": 3621.5,
       "lastDate": "2026-12-22",
-      "changeFirstRound": -13.25,
-      "changeSecondRound": -9.91,
-      "change30d": 2.71,
+      "changeFirstRound": -12.99,
+      "changeSecondRound": -9.64,
+      "change30d": 3.02,
       "source": "Yahoo Finance",
       "status": "ok",
       "signals": {
-        "rating": -0.5097402597402597,
+        "rating": -0.41883116883116883,
         "ratingMA": -0.9285714285714286,
-        "ratingOsc": -0.09090909090909091,
-        "rsi": 39.642672410056896,
-        "ema50": 3838.1204466766108,
-        "ema200": 4114.9991869897485,
-        "volatility": 1.0739763102059885,
+        "ratingOsc": 0.09090909090909091,
+        "rsi": 40.420426439729674,
+        "ema50": 3838.664760402101,
+        "ema200": 4115.1372964424845,
+        "volatility": 1.739126779037762,
         "source": "TradingView"
       }
     },
@@ -2384,24 +2396,24 @@
         },
         {
           "date": "2026-12-22",
-          "value": 81.45
+          "value": 83.85
         }
       ],
-      "last": 81.45,
+      "last": 83.85,
       "lastDate": "2026-12-22",
-      "changeFirstRound": -10.6,
-      "changeSecondRound": -21.13,
-      "change30d": -3.01,
+      "changeFirstRound": -7.97,
+      "changeSecondRound": -18.81,
+      "change30d": -0.15,
       "source": "Yahoo Finance",
       "status": "ok",
       "signals": {
-        "rating": -0.3787878787878788,
-        "ratingMA": -0.6666666666666666,
-        "ratingOsc": -0.09090909090909091,
-        "rsi": 46.00213336245883,
-        "ema50": 85.54275851719893,
-        "ema200": 84.89956412155306,
-        "volatility": 0.8499630450849934,
+        "rating": 0.1575757575757576,
+        "ratingMA": 0.13333333333333333,
+        "ratingOsc": 0.18181818181818182,
+        "rsi": 51.572569175520464,
+        "ema50": 85.63648400739501,
+        "ema200": 84.92334521608042,
+        "volatility": 4.804138950480403,
         "source": "TradingView"
       }
     }
