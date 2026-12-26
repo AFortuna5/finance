@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T00:39:43.749623+00:00",
+  "updatedAt": "2026-12-26T06:45:46.045866+00:00",
   "charts": [
     {
       "id": "selic",
@@ -1336,6 +1336,13 @@
       "value": "R$-38 bi",
       "hint": "Governo gasta acima do que arrecada quando negativo",
       "hintEn": "The government spends above revenue when negative"
+    },
+    {
+      "label": "Receita primária líquida",
+      "labelEn": "Net primary revenue",
+      "value": "R$2,13 tri",
+      "hint": "O que entra no caixa, sem juros",
+      "hintEn": "What flows into the till, before interest"
     }
   ],
   "sources": [
