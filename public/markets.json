@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T15:41:46.920495+00:00",
+  "updatedAt": "2026-12-27T20:08:50.209280+00:00",
   "elections": [
     {
       "date": "2026-10-04",
@@ -557,24 +557,24 @@
           "value": 5.6452
         },
         {
-          "date": "2026-12-26",
+          "date": "2026-12-27",
           "value": 5.6436
         }
       ],
       "last": 5.6436,
-      "lastDate": "2026-12-26",
+      "lastDate": "2026-12-27",
       "changeFirstRound": 8.05,
       "changeSecondRound": 13.78,
       "change30d": -0.12,
       "source": "Yahoo Finance",
       "status": "ok",
       "signals": {
-        "rating": 0.08116883116883117,
+        "rating": 0.03571428571428571,
         "ratingMA": 0.07142857142857142,
-        "ratingOsc": 0.09090909090909091,
+        "ratingOsc": 0,
         "rsi": 48.38984927792439,
-        "ema50": 5.579679817495694,
-        "ema200": 5.340047733799215,
+        "ema50": 5.582386491319392,
+        "ema200": 5.343118900627084,
         "volatility": 0,
         "source": "TradingView"
       }
@@ -1802,24 +1802,24 @@
         },
         {
           "date": "2026-12-26",
-          "value": 49857.1484
+          "value": 50049.7383
         }
       ],
-      "last": 49857.1484,
+      "last": 50049.7383,
       "lastDate": "2026-12-26",
-      "changeFirstRound": -41.88,
-      "changeSecondRound": -37.68,
-      "change30d": -15.95,
+      "changeFirstRound": -41.66,
+      "changeSecondRound": -37.44,
+      "change30d": -15.63,
       "source": "Yahoo Finance",
       "status": "ok",
       "signals": {
         "rating": -0.11212121212121212,
         "ratingMA": -0.13333333333333333,
         "ratingOsc": -0.09090909090909091,
-        "rsi": 49.322760376712765,
-        "ema50": 55214.93309874732,
-        "ema200": 67777.54932017907,
-        "volatility": 2.209692700861342,
+        "rsi": 49.85282963968926,
+        "ema50": 55222.62133404144,
+        "ema200": 67779.50006644773,
+        "volatility": 2.5505070871632602,
         "source": "TradingView"
       }
     },
