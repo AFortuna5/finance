@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T20:09:22.699277+00:00",
+  "updatedAt": "2026-12-27T23:59:25.069672+00:00",
   "charts": [
     {
       "id": "selic",
@@ -1330,13 +1330,6 @@
     }
   ],
   "tesouro": [
-    {
-      "label": "Receita primária líquida",
-      "labelEn": "Net primary revenue",
-      "value": "R$2,13 tri",
-      "hint": "O que entra no caixa, sem juros",
-      "hintEn": "What flows into the till, before interest"
-    },
     {
       "label": "Despesa primária total",
       "labelEn": "Total primary spending",
