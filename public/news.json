@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T22:28:56.186927+00:00",
+  "updatedAt": "2026-12-27T01:51:41.703256+00:00",
   "editionId": "2026-12-26",
   "failedFeeds": [],
   "translationFailures": 0,
@@ -10,7 +10,7 @@
       "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o",
       "category": "Geopolítica",
       "source": "BBC News",
-      "publishedAt": "2026-12-26T21:38:10+00:00",
+      "publishedAt": "2026-12-27T00:38:41+00:00",
       "language": "en",
       "description": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
       "summary": "Este é o ataque israelita mais significativo ao Hezbollah desde que Gadi Eisenkot se tornou primeiro-ministro no início deste mês.",
@@ -21,7 +21,7 @@
       "topicEn": "Fiscal and activity",
       "contextEn": "Activity and public accounts influence tax revenue, credit demand and risk perception. Compare real and nominal values, the reference period and revisions before calling a trend.",
       "questionEn": "Is the move a one-off or does it show up in a comparable data series?",
-      "score": 11.58
+      "score": 11.39
     },
     {
       "title": "China deve arrecadar recorde de R$ 1,68 tri em IR em 2026",
@@ -40,7 +40,7 @@
       "topicEn": "Trade and geopolitics",
       "contextEn": "Conflicts and trade barriers can alter supply chains, freight and capital flows. A political risk only becomes an economic effect through its duration, scale and exposure.",
       "questionEn": "What is the concrete economic channel: energy, trade, currency or financing?",
-      "score": 41.47
+      "score": 39.78
     },
     {
       "title": "Navio de guerra da Marinha dos EUA avistado ao largo de Cuba à medida que aumentam os temores de um ataque",
@@ -59,7 +59,7 @@
       "topicEn": "Fiscal and activity",
       "contextEn": "Activity and public accounts influence tax revenue, credit demand and risk perception. Compare real and nominal values, the reference period and revisions before calling a trend.",
       "questionEn": "Is the move a one-off or does it show up in a comparable data series?",
-      "score": 11.3
+      "score": 9.61
     },
     {
       "title": "Aposentei-me aos 45 anos com US$ 5 milhões e sem dívidas. Por que só posso justificar o desperdício em viagens em classe executiva?",
@@ -78,7 +78,7 @@
       "topicEn": "Fiscal and activity",
       "contextEn": "Activity and public accounts influence tax revenue, credit demand and risk perception. Compare real and nominal values, the reference period and revisions before calling a trend.",
       "questionEn": "Is the move a one-off or does it show up in a comparable data series?",
-      "score": 40.38
+      "score": 38.69
     },
     {
       "title": "Paquistão fecha as operações da Al Jazeera por cobertura de ataque à mina da Barrick",
@@ -97,7 +97,7 @@
       "topicEn": "Companies and markets",
       "contextEn": "Earnings, funding conditions and expectations change how companies are valued. A stock rising does not prove structural improvement; check the headline against profits, debt and cash generation.",
       "questionEn": "What changed in results or expectations, and over which horizon?",
-      "score": 47.34
+      "score": 45.65
     },
     {
       "title": "‘Isso me mantém acordado à noite’: agentes de IA desonestos poderiam esvaziar minha conta bancária e minhas economias?",
@@ -116,7 +116,7 @@
       "topicEn": "Companies and markets",
       "contextEn": "Earnings, funding conditions and expectations change how companies are valued. A stock rising does not prove structural improvement; check the headline against profits, debt and cash generation.",
       "questionEn": "What changed in results or expectations, and over which horizon?",
-      "score": 40.13
+      "score": 38.44
     },
     {
       "title": "Banco do Brasil (BBAS3): Luiz Barsi vê recuperação em algum momento e diz: ‘não vai quebrar’",
@@ -135,7 +135,7 @@
       "topicEn": "Companies and markets",
       "contextEn": "Earnings, funding conditions and expectations change how companies are valued. A stock rising does not prove structural improvement; check the headline against profits, debt and cash generation.",
       "questionEn": "What changed in results or expectations, and over which horizon?",
-      "score": 46.89
+      "score": 45.2
     },
     {
       "title": "O movimento de vendas do Boxing Day caiu 11% ano a ano",
@@ -154,7 +154,7 @@
       "topicEn": "Fiscal and activity",
       "contextEn": "Activity and public accounts influence tax revenue, credit demand and risk perception. Compare real and nominal values, the reference period and revisions before calling a trend.",
       "questionEn": "Is the move a one-off or does it show up in a comparable data series?",
-      "score": 9.83
+      "score": 8.14
     },
     {
       "title": "Oferecer $ 19.000 isentos de impostos parece simples - até que as expectativas da família e as restrições atrapalhem",
@@ -173,7 +173,7 @@
       "topicEn": "Fiscal and activity",
       "contextEn": "Activity and public accounts influence tax revenue, credit demand and risk perception. Compare real and nominal values, the reference period and revisions before calling a trend.",
       "questionEn": "Is the move a one-off or does it show up in a comparable data series?",
-      "score": 39.73
+      "score": 38.04
     },
     {
       "title": "Luiz Barsi abre estratégia para 2027 e cita uma empresa que voltou a investir",
@@ -192,7 +192,7 @@
       "topicEn": "Companies and markets",
       "contextEn": "Earnings, funding conditions and expectations change how companies are valued. A stock rising does not prove structural improvement; check the headline against profits, debt and cash generation.",
       "questionEn": "What changed in results or expectations, and over which horizon?",
-      "score": 46.57
+      "score": 44.88
     },
     {
       "title": "Finlândia acusa Rússia de nova violação do espaço aéreo, dias depois de abater suposto míssil",
@@ -211,7 +211,7 @@
       "topicEn": "Trade and geopolitics",
       "contextEn": "Conflicts and trade barriers can alter supply chains, freight and capital flows. A political risk only becomes an economic effect through its duration, scale and exposure.",
       "questionEn": "What is the concrete economic channel: energy, trade, currency or financing?",
-      "score": 39.16
+      "score": 37.47
     },
     {
       "title": "Lula confirma Gilberto Kassab como ministro das Cidades no próximo mandato",
@@ -230,7 +230,7 @@
       "topicEn": "Elections and politics",
       "contextEn": "Political disputes and decisions sway the exchange rate, future rates and risk appetite. Polls measure intent, not results; markets react to the gap between expected and confirmed.",
       "questionEn": "What was already priced in and what does this story change in the electoral landscape or the government agenda?",
-      "score": 38.68
+      "score": 36.99
     },
     {
       "title": "Datafolha: Rejeição ao STF recua, mas 4 em cada 10 brasileiros ainda avaliam ministros negativamente",
@@ -249,7 +249,7 @@
       "topicEn": "Elections and politics",
       "contextEn": "Political disputes and decisions sway the exchange rate, future rates and risk appetite. Polls measure intent, not results; markets react to the gap between expected and confirmed.",
       "questionEn": "What was already priced in and what does this story change in the electoral landscape or the government agenda?",
-      "score": 45.07
+      "score": 43.38
     },
     {
       "title": "Lula diz que vai reforçar fiscalização em lares de idosos após incêndio em SC",
@@ -268,7 +268,7 @@
       "topicEn": "Fiscal and activity",
       "contextEn": "Activity and public accounts influence tax revenue, credit demand and risk perception. Compare real and nominal values, the reference period and revisions before calling a trend.",
       "questionEn": "Is the move a one-off or does it show up in a comparable data series?",
-      "score": 37.99
+      "score": 36.3
     },
     {
       "title": "Rússia lança ataques com mísseis contra a Ucrânia com o fim do cessar-fogo",
@@ -287,7 +287,7 @@
       "topicEn": "Trade and geopolitics",
       "contextEn": "Conflicts and trade barriers can alter supply chains, freight and capital flows. A political risk only becomes an economic effect through its duration, scale and exposure.",
       "questionEn": "What is the concrete economic channel: energy, trade, currency or financing?",
-      "score": 37.46
+      "score": 35.77
     },
     {
       "title": "Investidor estrangeiro retira US$ 700 milhões da Bolsa brasileira em uma semana, aponta Goldman Sachs",
@@ -306,7 +306,7 @@
       "topicEn": "Companies and markets",
       "contextEn": "Earnings, funding conditions and expectations change how companies are valued. A stock rising does not prove structural improvement; check the headline against profits, debt and cash generation.",
       "questionEn": "What changed in results or expectations, and over which horizon?",
-      "score": 44.42
+      "score": 42.73
     },
     {
       "title": "Zelensky alerta sobre potenciais ataques “massivos” da Rússia antes do próximo cessar-fogo",
@@ -325,7 +325,7 @@
       "topicEn": "Trade and geopolitics",
       "contextEn": "Conflicts and trade barriers can alter supply chains, freight and capital flows. A political risk only becomes an economic effect through its duration, scale and exposure.",
       "questionEn": "What is the concrete economic channel: energy, trade, currency or financing?",
-      "score": 37.3
+      "score": 35.61
     },
     {
       "title": "China planeja aumentar gastos em 2027 para impulsionar economia",
@@ -344,7 +344,7 @@
       "topicEn": "Trade and geopolitics",
       "contextEn": "Conflicts and trade barriers can alter supply chains, freight and capital flows. A political risk only becomes an economic effect through its duration, scale and exposure.",
       "questionEn": "What is the concrete economic channel: energy, trade, currency or financing?",
-      "score": 43.67
+      "score": 41.98
     },
     {
       "title": "Datafolha: 40% consideram ruim ou péssimo o trabalho dos ministros do STF",
@@ -363,7 +363,7 @@
       "topicEn": "Elections and politics",
       "contextEn": "Political disputes and decisions sway the exchange rate, future rates and risk appetite. Polls measure intent, not results; markets react to the gap between expected and confirmed.",
       "questionEn": "What was already priced in and what does this story change in the electoral landscape or the government agenda?",
-      "score": 36.44
+      "score": 34.75
     },
     {
       "title": "Guarde as etiquetas e venda imediatamente - como ganhar dinheiro com presentes de Natal indesejados",
@@ -382,7 +382,7 @@
       "topicEn": "Fiscal and activity",
       "contextEn": "Activity and public accounts influence tax revenue, credit demand and risk perception. Compare real and nominal values, the reference period and revisions before calling a trend.",
       "questionEn": "Is the move a one-off or does it show up in a comparable data series?",
-      "score": 5.68
+      "score": 3.99
     },
     {
       "title": "Como o calor extremo afeta a saúde dos trabalhadores e a economia",
@@ -401,7 +401,7 @@
       "topicEn": "Fiscal and activity",
       "contextEn": "Activity and public accounts influence tax revenue, credit demand and risk perception. Compare real and nominal values, the reference period and revisions before calling a trend.",
       "questionEn": "Is the move a one-off or does it show up in a comparable data series?",
-      "score": 41.26
+      "score": 39.57
     },
     {
       "title": "Um ataque de IA a um banco central e ao UBS em Miami? As 10 previsões ousadas de um banco para 2027",
@@ -420,7 +420,7 @@
       "topicEn": "Rates and inflation",
       "contextEn": "Rates change the cost of credit and the discount rate used to value investments. Inflation and expectations steer central banks; asset reactions depend on what was already priced in.",
       "questionEn": "Did the data shift expectations for the next rates or merely confirm what was expected?",
-      "score": 33.76
+      "score": 32.07
     },
     {
       "title": "A China está a caminho de um recorde de arrecadação de impostos de US$ 300 bilhões após a repressão aos ricos",
@@ -439,7 +439,7 @@
       "topicEn": "Trade and geopolitics",
       "contextEn": "Conflicts and trade barriers can alter supply chains, freight and capital flows. A political risk only becomes an economic effect through its duration, scale and exposure.",
       "questionEn": "What is the concrete economic channel: energy, trade, currency or financing?",
-      "score": 33.26
+      "score": 31.57
     },
     {
       "title": "EUA e China conseguirão manter sua frágil trégua em 2027?",
@@ -458,7 +458,7 @@
       "topicEn": "Trade and geopolitics",
       "contextEn": "Conflicts and trade barriers can alter supply chains, freight and capital flows. A political risk only becomes an economic effect through its duration, scale and exposure.",
       "questionEn": "What is the concrete economic channel: energy, trade, currency or financing?",
-      "score": 40.26
+      "score": 38.57
     },
     {
       "title": "As mulheres que escolheram comprar imóveis com amigas e irmãs: 'Confiava mais nela do que no meu marido'",
@@ -477,7 +477,7 @@
       "topicEn": "Energy and commodities",
       "contextEn": "Energy and raw materials feed into transport and production costs. Supply shocks can affect inflation and the income of exporters and importers in different ways.",
       "questionEn": "Does the move come from supply, demand or disruption risk?",
-      "score": 39.26
+      "score": 37.57
     },
     {
       "title": "O ano turbulento no mercado de ações mais aquecido do mundo",
@@ -496,7 +496,7 @@
       "topicEn": "Companies and markets",
       "contextEn": "Earnings, funding conditions and expectations change how companies are valued. A stock rising does not prove structural improvement; check the headline against profits, debt and cash generation.",
       "questionEn": "What changed in results or expectations, and over which horizon?",
-      "score": 31.76
+      "score": 30.07
     },
     {
       "title": "Perdão de dívidas do MEI: entenda quais débitos serão zerados em 2027",
@@ -792,7 +792,7 @@
       "referenceDate": "24/12/2026",
       "source": "Banco Central · SGS",
       "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.1/dados/ultimos/10?formato=json",
-      "checkedAt": "2026-12-26T22:28:56.390929+00:00",
+      "checkedAt": "2026-12-27T01:51:41.956679+00:00",
       "status": "ok"
     },
     {
@@ -803,7 +803,7 @@
       "referenceDate": "01/11/2026",
       "source": "Banco Central · SGS",
       "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.433/dados/ultimos/10?formato=json",
-      "checkedAt": "2026-12-26T22:28:56.389396+00:00",
+      "checkedAt": "2026-12-27T01:51:42.079674+00:00",
       "status": "ok"
     },
     {
@@ -814,7 +814,7 @@
       "referenceDate": "01/11/2026",
       "source": "Banco Central · SGS",
       "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.13522/dados/ultimos/10?formato=json",
-      "checkedAt": "2026-12-26T22:28:56.889585+00:00",
+      "checkedAt": "2026-12-27T01:51:42.032109+00:00",
       "status": "ok"
     }
   ],
@@ -882,7 +882,7 @@
         "url": "https://www.bls.gov/schedule/"
       }
     ],
-    "checkedAt": "2026-12-26T22:28:57.095816+00:00"
+    "checkedAt": "2026-12-27T01:51:42.387720+00:00"
   },
   "method": "Seleção automática por atualidade, relevância temática e diversidade; resumo extraído da descrição RSS, com tradução automática quando disponível. Contexto educativo por tema, sem previsão de preços."
 }
