@@ -1,27 +1,222 @@
 {
-  "updatedAt": "2027-01-01T01:18:54.922180+00:00",
-  "editionId": "2026-12-31",
+  "updatedAt": "2027-01-01T08:51:14.798476+00:00",
+  "editionId": "2027-01-01",
   "failedFeeds": [],
   "translationFailures": 0,
   "articles": [
     {
-      "title": "Por que a China está preocupada com a ameaça de criptografia da IA",
-      "titleOriginal": "Why China is worried about AI’s encryption threat",
-      "url": "https://www.ft.com/content/62a58427-9b1d-4b9e-b87a-68a6b61a485e?syn-25a6b1a6=1",
+      "title": "A guerra no Irã vai terminar em 2027? Por que os especialistas preveem um impasse prolongado",
+      "titleOriginal": "Will the Iran war end in 2027? Why experts see a prolonged standoff",
+      "url": "https://www.cnbc.com/2027/01/01/will-the-iran-war-end-in-2027.html",
       "category": "Mercados",
-      "source": "Financial Times",
-      "publishedAt": "2027-01-01T01:00:17+00:00",
+      "source": "CNBC",
+      "publishedAt": "2027-01-01T08:05:30+00:00",
       "language": "en",
-      "description": "Alarm bells in Beijing follow unexpected strength in cryptographic research shown by MiniMax’s latest model",
-      "summary": "Os alarmes em Pequim seguem a força inesperada na pesquisa criptográfica mostrada pelo modelo mais recente do MiniMax",
+      "description": "A June deal unraveled. The U.S. and Iran are at odds over sanctions and a naval blockade, and analysts differ on the prospects for a ceasefire in 2027",
+      "summary": "Um acordo de junho desmoronou. Os Estados Unidos e o Irã estão em desacordo sobre sanções e um bloqueio naval, e os analistas divergem sobre as perspectivas de um cessar-fogo em 2027.",
       "translationStatus": "translated",
+      "translationProvider": "MyMemory",
       "topic": "Comércio e geopolítica",
       "context": "Conflitos e barreiras comerciais podem alterar cadeias de suprimentos, fretes e fluxos de capital. Um risco político só se traduz em efeito econômico conforme sua duração, escala e exposição dos países.",
       "question": "Qual é o canal econômico concreto: energia, comércio, moeda ou financiamento?",
       "topicEn": "Trade and geopolitics",
       "contextEn": "Conflicts and trade barriers can alter supply chains, freight and capital flows. A political risk only becomes an economic effect through its duration, scale and exposure.",
       "questionEn": "What is the concrete economic channel: energy, trade, currency or financing?",
-      "score": 41.85
+      "score": 41.62
+    },
+    {
+      "title": "\"Nada iminente\" planejado contra o Irã, diz Trump após notícias de que ele estava considerando ataques",
+      "titleOriginal": "'Nothing imminent' planned against Iran, Trump says after reports he was weighing strikes",
+      "url": "https://www.bbc.co.uk/news/articles/ckeqqr4qwpv7o",
+      "category": "Geopolítica",
+      "source": "BBC News",
+      "publishedAt": "2027-01-01T06:13:43+00:00",
+      "language": "en",
+      "description": "President Trump accuses Iran of \"misbehaving\" after Tehran said it was \"locked and loaded\" to confront any new aggression.",
+      "summary": "O presidente Trump acusa o Irã de \"se comportar mal\" depois que Teerã disse estar \"pronta para o combate\" para enfrentar qualquer nova agressão.",
+      "translationStatus": "translated",
+      "translationProvider": "MyMemory",
+      "topic": "Eleições e política",
+      "context": "Disputas e decisões políticas influenciam câmbio, juros futuros e apetite por risco. Sondagens medem intenção, não resultado; mercados reagem à diferença entre o esperado e o confirmado.",
+      "question": "O que já estava no preço e o que a notícia muda no cenário eleitoral ou na agenda do governo?",
+      "topicEn": "Elections and politics",
+      "contextEn": "Political disputes and decisions sway the exchange rate, future rates and risk appetite. Polls measure intent, not results; markets react to the gap between expected and confirmed.",
+      "questionEn": "What was already priced in and what does this story change in the electoral landscape or the government agenda?",
+      "score": 40.69
+    },
+    {
+      "title": "Ano novo, regras novas: o que muda para MEIs, pequenas empresas, autônomos e quem quer se aposentar",
+      "titleOriginal": "Ano novo, regras novas: o que muda para MEIs, pequenas empresas, autônomos e quem quer se aposentar",
+      "url": "https://g1.globo.com/trabalho-e-carreira/noticia/2027/01/01/o-que-muda-para-meis-pequenas-empresas-autonomos-e-quem-quer-se-aposentar.ghtml",
+      "category": "Brasil",
+      "source": "G1 Economia",
+      "publishedAt": "2027-01-01T06:00:00+00:00",
+      "language": "pt",
+      "description": "Agora no g1 A partir desta sexta-feira (1º), entram em vigor mudanças que afetam microempreendedores individuais, pequenas empresas, profissionais liberais e trabalhadores que planejam se aposentar. As alterações têm quatro",
+      "translationStatus": "original",
+      "summary": "Agora no g1 A partir desta sexta-feira (1º), entram em vigor mudanças que afetam microempreendedores individuais, pequenas empresas, profissionais liberais e trabalhadores que planejam se aposentar. As alterações têm quatro",
+      "topic": "Empresas e mercados",
+      "context": "Resultados, condições de financiamento e expectativas mudam a avaliação de empresas. Alta de uma ação não prova melhora estrutural; confronte a manchete com lucros, dívida e geração de caixa.",
+      "question": "O que mudou nos resultados ou nas expectativas, e em qual horizonte?",
+      "topicEn": "Companies and markets",
+      "contextEn": "Earnings, funding conditions and expectations change how companies are valued. A stock rising does not prove structural improvement; check the headline against profits, debt and cash generation.",
+      "questionEn": "What changed in results or expectations, and over which horizon?",
+      "score": 47.57
+    },
+    {
+      "title": "Pesquisa do FT revela que as principais economias estão preparadas para enfrentar as mudanças nos empregos causadas pela IA em 2027",
+      "titleOriginal": "Major economies set to withstand AI jobs disruption in 2027, FT poll finds",
+      "url": "https://www.ft.com/content/be786d1e-2ac9-4f7f-a899-f5fbe545ae13?syn-25a6b1a6=1",
+      "category": "Mercados",
+      "source": "Financial Times",
+      "publishedAt": "2027-01-01T05:00:19+00:00",
+      "language": "en",
+      "description": "Survey shows economists believe younger workers are vulnerable, and AI over-investment and cyber attacks pose risks to global growth",
+      "summary": "Pesquisa mostra que economistas acreditam que os trabalhadores mais jovens são vulneráveis e que o investimento excessivo em IA e os ataques cibernéticos representam riscos para o crescimento global",
+      "translationStatus": "translated",
+      "translationProvider": "MyMemory",
+      "topic": "Fiscal e atividade",
+      "context": "Atividade e contas públicas influenciam arrecadação, demanda por crédito e percepção de risco. Compare valores reais e nominais, o período de referência e revisões antes de concluir uma tendência.",
+      "question": "O movimento é pontual ou aparece em uma série de dados comparáveis?",
+      "topicEn": "Fiscal and activity",
+      "contextEn": "Activity and public accounts influence tax revenue, credit demand and risk perception. Compare real and nominal values, the reference period and revisions before calling a trend.",
+      "questionEn": "Is the move a one-off or does it show up in a comparable data series?",
+      "score": 40.08
+    },
+    {
+      "title": "Excesso de banqueiros na Suíça: o desemprego no setor atinge nível recorde",
+      "titleOriginal": "Switzerland’s surplus bankers: unemployment in sector hits record high",
+      "url": "https://www.ft.com/content/51a1277d-bdf7-4604-a83d-5680abcfea41?syn-25a6b1a6=1",
+      "category": "Mercados",
+      "source": "Financial Times",
+      "publishedAt": "2027-01-01T05:00:09+00:00",
+      "language": "en",
+      "description": "Collapse of Credit Suisse and adoption of AI reshape jobs market in one of world’s leading financial centres",
+      "summary": "O colapso do Credit Suisse e a adoção da IA remodelam o mercado de trabalho em um dos principais centros financeiros do mundo",
+      "translationStatus": "translated",
+      "translationProvider": "MyMemory",
+      "topic": "Fiscal e atividade",
+      "context": "Atividade e contas públicas influenciam arrecadação, demanda por crédito e percepção de risco. Compare valores reais e nominais, o período de referência e revisões antes de concluir uma tendência.",
+      "question": "O movimento é pontual ou aparece em uma série de dados comparáveis?",
+      "topicEn": "Fiscal and activity",
+      "contextEn": "Activity and public accounts influence tax revenue, credit demand and risk perception. Compare real and nominal values, the reference period and revisions before calling a trend.",
+      "questionEn": "Is the move a one-off or does it show up in a comparable data series?",
+      "score": 40.08
+    },
+    {
+      "title": "China anuncia que tomará medidas contra EUA após proibição de carros chineses até 2042",
+      "titleOriginal": "China anuncia que tomará medidas contra EUA após proibição de carros chineses até 2042",
+      "url": "https://g1.globo.com/carros/noticia/2027/01/01/china-anuncia-que-tomara-medidas-contra-eua-apos-proibicao-de-carros-chineses-ate-2042.ghtml",
+      "category": "Brasil",
+      "source": "G1 Economia",
+      "publishedAt": "2027-01-01T04:37:12+00:00",
+      "language": "pt",
+      "description": "A China afirmou nesta sexta-feira (1º) que vai retaliar os Estados Unidos após o presidente Donald Trump sancionar uma lei que proíbe a venda de carros chineses no mercado americano",
+      "translationStatus": "original",
+      "summary": "A China afirmou nesta sexta-feira (1º) que vai retaliar os Estados Unidos após o presidente Donald Trump sancionar uma lei que proíbe a venda de carros chineses no mercado americano",
+      "topic": "Comércio e geopolítica",
+      "context": "Conflitos e barreiras comerciais podem alterar cadeias de suprimentos, fretes e fluxos de capital. Um risco político só se traduz em efeito econômico conforme sua duração, escala e exposição dos países.",
+      "question": "Qual é o canal econômico concreto: energia, comércio, moeda ou financiamento?",
+      "topicEn": "Trade and geopolitics",
+      "contextEn": "Conflicts and trade barriers can alter supply chains, freight and capital flows. A political risk only becomes an economic effect through its duration, scale and exposure.",
+      "questionEn": "What is the concrete economic channel: energy, trade, currency or financing?",
+      "score": 46.88
+    },
+    {
+      "title": "Trump aumenta tarifas automotivas dos EUA sobre o Canadá em escalada da guerra comercial",
+      "titleOriginal": "Trump raises US auto tariffs on Canada in trade war escalation",
+      "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o",
+      "category": "Mundo",
+      "source": "BBC News",
+      "publishedAt": "2027-01-01T04:10:27+00:00",
+      "language": "en",
+      "description": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
+      "summary": "Especialistas dizem que as taxas podem perturbar o setor automotivo da América do Norte – o segundo maior do mundo, atrás da China.",
+      "translationStatus": "translated",
+      "topic": "Eleições e política",
+      "context": "Disputas e decisões políticas influenciam câmbio, juros futuros e apetite por risco. Sondagens medem intenção, não resultado; mercados reagem à diferença entre o esperado e o confirmado.",
+      "question": "O que já estava no preço e o que a notícia muda no cenário eleitoral ou na agenda do governo?",
+      "topicEn": "Elections and politics",
+      "contextEn": "Political disputes and decisions sway the exchange rate, future rates and risk appetite. Polls measure intent, not results; markets react to the gap between expected and confirmed.",
+      "questionEn": "What was already priced in and what does this story change in the electoral landscape or the government agenda?",
+      "score": 39.66
+    },
+    {
+      "title": "Trump vai impor uma tarifa de 35% aos carros canadenses em uma escalada da guerra comercial",
+      "titleOriginal": "Trump to hit Canadian cars with 35% tariff in escalation of trade war",
+      "url": "https://www.ft.com/content/84a0eb67-c37c-427c-9ffa-6889de124063?syn-25a6b1a6=1",
+      "category": "Mercados",
+      "source": "Financial Times",
+      "publishedAt": "2027-01-01T03:19:36+00:00",
+      "language": "en",
+      "description": "US president’s decision draws rebuke from Mark Carney and threatens to inflame affordability crisis",
+      "summary": "A decisão do presidente dos EUA recebe críticas de Mark Carney e ameaça agravar a crise de acessibilidade",
+      "translationStatus": "translated",
+      "translationProvider": "MyMemory",
+      "topic": "Eleições e política",
+      "context": "Disputas e decisões políticas influenciam câmbio, juros futuros e apetite por risco. Sondagens medem intenção, não resultado; mercados reagem à diferença entre o esperado e o confirmado.",
+      "question": "O que já estava no preço e o que a notícia muda no cenário eleitoral ou na agenda do governo?",
+      "topicEn": "Elections and politics",
+      "contextEn": "Political disputes and decisions sway the exchange rate, future rates and risk appetite. Polls measure intent, not results; markets react to the gap between expected and confirmed.",
+      "questionEn": "What was already priced in and what does this story change in the electoral landscape or the government agenda?",
+      "score": 39.24
+    },
+    {
+      "title": "Bolsa Família 2027: veja as datas de pagamento de janeiro e o calendário completo",
+      "titleOriginal": "Bolsa Família 2027: veja as datas de pagamento de janeiro e o calendário completo",
+      "url": "https://g1.globo.com/economia/noticia/2027/01/01/bolsa-familia-2027-veja-as-datas-de-pagamento.ghtml",
+      "category": "Brasil",
+      "source": "G1 Economia",
+      "publishedAt": "2027-01-01T03:00:00+00:00",
+      "language": "pt",
+      "description": "Bolsa Família terá pagamento unificado para beneficiários em 10 de dezembro A Caixa Econômica Federal inicia os pagamentos do Bolsa Família 2027 no dia 18 de janeiro. Os primeiros a",
+      "translationStatus": "original",
+      "summary": "Bolsa Família terá pagamento unificado para beneficiários em 10 de dezembro A Caixa Econômica Federal inicia os pagamentos do Bolsa Família 2027 no dia 18 de janeiro. Os primeiros a",
+      "topic": "Empresas e mercados",
+      "context": "Resultados, condições de financiamento e expectativas mudam a avaliação de empresas. Alta de uma ação não prova melhora estrutural; confronte a manchete com lucros, dívida e geração de caixa.",
+      "question": "O que mudou nos resultados ou nas expectativas, e em qual horizonte?",
+      "topicEn": "Companies and markets",
+      "contextEn": "Earnings, funding conditions and expectations change how companies are valued. A stock rising does not prove structural improvement; check the headline against profits, debt and cash generation.",
+      "questionEn": "What changed in results or expectations, and over which horizon?",
+      "score": 46.07
+    },
+    {
+      "title": "Simples Nacional muda em 2027: veja as novas regras para empresas",
+      "titleOriginal": "Simples Nacional muda em 2027: veja as novas regras para empresas",
+      "url": "https://g1.globo.com/empreendedorismo/noticia/2027/01/01/simples-nacional-regras-2027.ghtml",
+      "category": "Brasil",
+      "source": "G1 Economia",
+      "publishedAt": "2027-01-01T03:00:00+00:00",
+      "language": "pt",
+      "description": "O MEI deve fazer a declaração Anual do Simples Nacional (DASN-SIMEI) Divulgação/Sebrae Com a reforma tributária, micro e pequenas empresas enquadradas no Simples Nacional passam a seguir novas regras a",
+      "translationStatus": "original",
+      "summary": "O MEI deve fazer a declaração Anual do Simples Nacional (DASN-SIMEI) Divulgação/Sebrae Com a reforma tributária, micro e pequenas empresas enquadradas no Simples Nacional passam a seguir novas regras a",
+      "topic": "Empresas e mercados",
+      "context": "Resultados, condições de financiamento e expectativas mudam a avaliação de empresas. Alta de uma ação não prova melhora estrutural; confronte a manchete com lucros, dívida e geração de caixa.",
+      "question": "O que mudou nos resultados ou nas expectativas, e em qual horizonte?",
+      "topicEn": "Companies and markets",
+      "contextEn": "Earnings, funding conditions and expectations change how companies are valued. A stock rising does not prove structural improvement; check the headline against profits, debt and cash generation.",
+      "questionEn": "What changed in results or expectations, and over which horizon?",
+      "score": 46.07
+    },
+    {
+      "title": "MEI 2027: entenda perdão de dívidas, aumento do teto, concessão de R$ 5 mil, tributos e contribuição maior",
+      "titleOriginal": "MEI 2027: entenda perdão de dívidas, aumento do teto, concessão de R$ 5 mil, tributos e contribuição maior",
+      "url": "https://g1.globo.com/empreendedorismo/noticia/2027/01/01/mei-2027-dividas-teto-pix-contribuicao.ghtml",
+      "category": "Brasil",
+      "source": "G1 Economia",
+      "publishedAt": "2027-01-01T03:00:00+00:00",
+      "language": "pt",
+      "description": "Agora no g1 O ano de 2027 começa com uma série de mudanças importantes para quem é Microempreendedor Individual (MEI). Entre os principais pontos estão o reajuste da contribuição mensal,",
+      "translationStatus": "original",
+      "summary": "Agora no g1 O ano de 2027 começa com uma série de mudanças importantes para quem é Microempreendedor Individual (MEI). Entre os principais pontos estão o reajuste da contribuição mensal,",
+      "topic": "Fiscal e atividade",
+      "context": "Atividade e contas públicas influenciam arrecadação, demanda por crédito e percepção de risco. Compare valores reais e nominais, o período de referência e revisões antes de concluir uma tendência.",
+      "question": "O movimento é pontual ou aparece em uma série de dados comparáveis?",
+      "topicEn": "Fiscal and activity",
+      "contextEn": "Activity and public accounts influence tax revenue, credit demand and risk perception. Compare real and nominal values, the reference period and revisions before calling a trend.",
+      "questionEn": "Is the move a one-off or does it show up in a comparable data series?",
+      "score": 46.07
     },
     {
       "title": "Fux propõe acabar com Turmas do STF, limitar decisões individuais de ministros e mudança nas regras de julgamentos",
@@ -40,7 +235,27 @@
       "topicEn": "Elections and politics",
       "contextEn": "Political disputes and decisions sway the exchange rate, future rates and risk appetite. Polls measure intent, not results; markets react to the gap between expected and confirmed.",
       "questionEn": "What was already priced in and what does this story change in the electoral landscape or the government agenda?",
-      "score": 41.39
+      "score": 37.62
+    },
+    {
+      "title": "As contas de energia aumentam para milhões de pessoas com a entrada em vigor do novo teto de preços",
+      "titleOriginal": "Energy bills rise for millions as new price cap kicks in",
+      "url": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo",
+      "category": "Mundo",
+      "source": "BBC News",
+      "publishedAt": "2027-01-01T00:03:35+00:00",
+      "language": "en",
+      "description": "Costs are going up by 26% but more than 20 million households will receive a one-off £100 payment.",
+      "summary": "Os custos estão subindo 26%, mas mais de 20 milhões de famílias receberão um pagamento único de £ 100.",
+      "translationStatus": "translated",
+      "translationProvider": "MyMemory",
+      "topic": "Energia e commodities",
+      "context": "Energia e matérias-primas entram nos custos de transporte e produção. Choques de oferta podem afetar a inflação e a renda de países exportadores e importadores de maneiras diferentes.",
+      "question": "A mudança vem da oferta, da demanda ou do risco de interrupção?",
+      "topicEn": "Energy and commodities",
+      "contextEn": "Energy and raw materials feed into transport and production costs. Supply shocks can affect inflation and the income of exporters and importers in different ways.",
+      "questionEn": "Does the move come from supply, demand or disruption risk?",
+      "score": 37.6
     },
     {
       "title": "Irã diz estar pronto para nova guerra enquanto Trump avalia retomar ataques",
@@ -59,45 +274,7 @@
       "topicEn": "Elections and politics",
       "contextEn": "Political disputes and decisions sway the exchange rate, future rates and risk appetite. Polls measure intent, not results; markets react to the gap between expected and confirmed.",
       "questionEn": "What was already priced in and what does this story change in the electoral landscape or the government agenda?",
-      "score": 48.33
-    },
-    {
-      "title": "Trump aumenta tarifas automotivas dos EUA sobre o Canadá em escalada da guerra comercial",
-      "titleOriginal": "Trump raises US auto tariffs on Canada in trade war escalation",
-      "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o",
-      "category": "Geopolítica",
-      "source": "BBC News",
-      "publishedAt": "2026-12-31T23:49:15+00:00",
-      "language": "en",
-      "description": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
-      "summary": "Especialistas dizem que as taxas podem perturbar o setor automotivo da América do Norte – o segundo maior do mundo, atrás da China.",
-      "translationStatus": "translated",
-      "topic": "Eleições e política",
-      "context": "Disputas e decisões políticas influenciam câmbio, juros futuros e apetite por risco. Sondagens medem intenção, não resultado; mercados reagem à diferença entre o esperado e o confirmado.",
-      "question": "O que já estava no preço e o que a notícia muda no cenário eleitoral ou na agenda do governo?",
-      "topicEn": "Elections and politics",
-      "contextEn": "Political disputes and decisions sway the exchange rate, future rates and risk appetite. Polls measure intent, not results; markets react to the gap between expected and confirmed.",
-      "questionEn": "What was already priced in and what does this story change in the electoral landscape or the government agenda?",
-      "score": 41.25
-    },
-    {
-      "title": "Trump atingirá carros canadenses com tarifa de 35% em escalada da guerra comercial",
-      "titleOriginal": "Trump to hit Canadian cars with 35% tariff in escalation of trade war",
-      "url": "https://www.ft.com/content/84a0eb67-c37c-427c-9ffa-6889de124063?syn-25a6b1a6=1",
-      "category": "Mercados",
-      "source": "Financial Times",
-      "publishedAt": "2026-12-31T23:41:46+00:00",
-      "language": "en",
-      "description": "US president’s decision draws rebuke from Mark Carney and threatens to inflame an affordability crisis",
-      "summary": "A decisão do presidente dos EUA é repreendida por Mark Carney e ameaça inflamar uma crise de acessibilidade",
-      "translationStatus": "translated",
-      "topic": "Eleições e política",
-      "context": "Disputas e decisões políticas influenciam câmbio, juros futuros e apetite por risco. Sondagens medem intenção, não resultado; mercados reagem à diferença entre o esperado e o confirmado.",
-      "question": "O que já estava no preço e o que a notícia muda no cenário eleitoral ou na agenda do governo?",
-      "topicEn": "Elections and politics",
-      "contextEn": "Political disputes and decisions sway the exchange rate, future rates and risk appetite. Polls measure intent, not results; markets react to the gap between expected and confirmed.",
-      "questionEn": "What was already priced in and what does this story change in the electoral landscape or the government agenda?",
-      "score": 41.19
+      "score": 44.57
     },
     {
       "title": "Site e app da Caixa têm instabilidade nas apostas da Mega da Virada",
@@ -116,26 +293,7 @@
       "topicEn": "Fiscal and activity",
       "contextEn": "Activity and public accounts influence tax revenue, credit demand and risk perception. Compare real and nominal values, the reference period and revisions before calling a trend.",
       "questionEn": "Is the move a one-off or does it show up in a comparable data series?",
-      "score": 11.05
-    },
-    {
-      "title": "Rendimentos do petróleo e do Tesouro saltam enquanto Trump pondera novos ataques ao Irão",
-      "titleOriginal": "Oil and Treasury yields jump as Trump weighs new strikes on Iran",
-      "url": "https://www.ft.com/content/8926a9f4-670c-436a-afd2-c8eab8d94893?syn-25a6b1a6=1",
-      "category": "Mercados",
-      "source": "Financial Times",
-      "publishedAt": "2026-12-31T23:03:47+00:00",
-      "language": "en",
-      "description": "Traders fret over spectre of fresh flare-up of hostilities in the Middle East",
-      "summary": "Comerciantes preocupados com o espectro de um novo surto de hostilidades no Médio Oriente",
-      "translationStatus": "translated",
-      "topic": "Eleições e política",
-      "context": "Disputas e decisões políticas influenciam câmbio, juros futuros e apetite por risco. Sondagens medem intenção, não resultado; mercados reagem à diferença entre o esperado e o confirmado.",
-      "question": "O que já estava no preço e o que a notícia muda no cenário eleitoral ou na agenda do governo?",
-      "topicEn": "Elections and politics",
-      "contextEn": "Political disputes and decisions sway the exchange rate, future rates and risk appetite. Polls measure intent, not results; markets react to the gap between expected and confirmed.",
-      "questionEn": "What was already priced in and what does this story change in the electoral landscape or the government agenda?",
-      "score": 40.87
+      "score": 7.28
     },
     {
       "title": "Olavo Noleto será secretário-executivo da Secom",
@@ -154,7 +312,7 @@
       "topicEn": "Fiscal and activity",
       "contextEn": "Activity and public accounts influence tax revenue, credit demand and risk perception. Compare real and nominal values, the reference period and revisions before calling a trend.",
       "questionEn": "Is the move a one-off or does it show up in a comparable data series?",
-      "score": 10.85
+      "score": 7.08
     },
     {
       "title": "DF terá transporte gratuito para posse de Lula",
@@ -173,7 +331,7 @@
       "topicEn": "Fiscal and activity",
       "contextEn": "Activity and public accounts influence tax revenue, credit demand and risk perception. Compare real and nominal values, the reference period and revisions before calling a trend.",
       "questionEn": "Is the move a one-off or does it show up in a comparable data series?",
-      "score": 10.83
+      "score": 7.06
     },
     {
       "title": "Em áudio, Lula diz que continuará “cuidando” de Wolney Queiroz",
@@ -192,7 +350,7 @@
       "topicEn": "Fiscal and activity",
       "contextEn": "Activity and public accounts influence tax revenue, credit demand and risk perception. Compare real and nominal values, the reference period and revisions before calling a trend.",
       "questionEn": "Is the move a one-off or does it show up in a comparable data series?",
-      "score": 10.7
+      "score": 6.93
     },
     {
       "title": "Bolsas dos EUA têm perdas de até 2,76% na última semana do ano",
@@ -211,7 +369,7 @@
       "topicEn": "Companies and markets",
       "contextEn": "Earnings, funding conditions and expectations change how companies are valued. A stock rising does not prove structural improvement; check the headline against profits, debt and cash generation.",
       "questionEn": "What changed in results or expectations, and over which horizon?",
-      "score": 40.7
+      "score": 36.93
     },
     {
       "title": "Renda fixa lidera investimentos em 2026 e bitcoin fica em último",
@@ -230,7 +388,7 @@
       "topicEn": "Fiscal and activity",
       "contextEn": "Activity and public accounts influence tax revenue, credit demand and risk perception. Compare real and nominal values, the reference period and revisions before calling a trend.",
       "questionEn": "Is the move a one-off or does it show up in a comparable data series?",
-      "score": 10.44
+      "score": 6.67
     },
     {
       "title": "Inteligência dos EUA não constatou que Cuba tenha mísseis citados por Trump",
@@ -249,7 +407,7 @@
       "topicEn": "Elections and politics",
       "contextEn": "Political disputes and decisions sway the exchange rate, future rates and risk appetite. Polls measure intent, not results; markets react to the gap between expected and confirmed.",
       "questionEn": "What was already priced in and what does this story change in the electoral landscape or the government agenda?",
-      "score": 47.42
+      "score": 43.65
     },
     {
       "title": "Daniel Vorcaro recebe alta e retorna à Papudinha",
@@ -268,7 +426,7 @@
       "topicEn": "Fiscal and activity",
       "contextEn": "Activity and public accounts influence tax revenue, credit demand and risk perception. Compare real and nominal values, the reference period and revisions before calling a trend.",
       "questionEn": "Is the move a one-off or does it show up in a comparable data series?",
-      "score": 10.31
+      "score": 6.54
     },
     {
       "title": "Governo de São Paulo sanciona orçamento de R$ 411,2 bilhões para 2027",
@@ -287,26 +445,7 @@
       "topicEn": "Fiscal and activity",
       "contextEn": "Activity and public accounts influence tax revenue, credit demand and risk perception. Compare real and nominal values, the reference period and revisions before calling a trend.",
       "questionEn": "Is the move a one-off or does it show up in a comparable data series?",
-      "score": 46.91
-    },
-    {
-      "title": "Ações dos EUA registram pequenos ganhos no pior ano desde 2022",
-      "titleOriginal": "US stocks post slim gains in worst year since 2022",
-      "url": "https://www.ft.com/content/7c30454e-41ca-47d1-a855-e5093e6a6459?syn-25a6b1a6=1",
-      "category": "Mercados",
-      "source": "Financial Times",
-      "publishedAt": "2026-12-31T21:03:17+00:00",
-      "language": "en",
-      "description": "Rising interest rates and worries over AI spending have brought a storming rally to a screeching halt",
-      "summary": "O aumento das taxas de juros e as preocupações com os gastos com IA interromperam bruscamente uma alta violenta",
-      "translationStatus": "translated",
-      "topic": "Empresas e mercados",
-      "context": "Resultados, condições de financiamento e expectativas mudam a avaliação de empresas. Alta de uma ação não prova melhora estrutural; confronte a manchete com lucros, dívida e geração de caixa.",
-      "question": "O que mudou nos resultados ou nas expectativas, e em qual horizonte?",
-      "topicEn": "Companies and markets",
-      "contextEn": "Earnings, funding conditions and expectations change how companies are valued. A stock rising does not prove structural improvement; check the headline against profits, debt and cash generation.",
-      "questionEn": "What changed in results or expectations, and over which horizon?",
-      "score": 39.87
+      "score": 43.14
     },
     {
       "title": "Ouro fecha dia em alta, mas encerra 2026 como o pior ano desde 2013",
@@ -325,7 +464,7 @@
       "topicEn": "Energy and commodities",
       "contextEn": "Energy and raw materials feed into transport and production costs. Supply shocks can affect inflation and the income of exporters and importers in different ways.",
       "questionEn": "Does the move come from supply, demand or disruption risk?",
-      "score": 46.65
+      "score": 42.88
     },
     {
       "title": "As ações da Nvidia acabaram de ter seu pior ano desde 2022. Por que os analistas estão apostando em um grande retorno em 2027.",
@@ -344,7 +483,7 @@
       "topicEn": "Companies and markets",
       "contextEn": "Earnings, funding conditions and expectations change how companies are valued. A stock rising does not prove structural improvement; check the headline against profits, debt and cash generation.",
       "questionEn": "What changed in results or expectations, and over which horizon?",
-      "score": 39.63
+      "score": 35.87
     },
     {
       "title": "Rússia e Ucrânia trocam mais prisioneiros enquanto o cessar-fogo de ano novo se mantém, apesar das alegações de violações",
@@ -363,7 +502,7 @@
       "topicEn": "Trade and geopolitics",
       "contextEn": "Conflicts and trade barriers can alter supply chains, freight and capital flows. A political risk only becomes an economic effect through its duration, scale and exposure.",
       "questionEn": "What is the concrete economic channel: energy, trade, currency or financing?",
-      "score": 39.47
+      "score": 35.7
     },
     {
       "title": "Preços do petróleo registram maior ganho anual em 5 anos enquanto Trump avalia novos ataques ao Irã",
@@ -382,26 +521,7 @@
       "topicEn": "Elections and politics",
       "contextEn": "Political disputes and decisions sway the exchange rate, future rates and risk appetite. Polls measure intent, not results; markets react to the gap between expected and confirmed.",
       "questionEn": "What was already priced in and what does this story change in the electoral landscape or the government agenda?",
-      "score": 39.41
-    },
-    {
-      "title": "Os preços do cobre saltaram mais desde julho de 2025, após a tarifa de 15% de Trump",
-      "titleOriginal": "Copper prices jump the most since July 2025 after Trump’s 15% tariff",
-      "url": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html",
-      "category": "Mercados",
-      "source": "CNBC",
-      "publishedAt": "2026-12-31T19:21:31+00:00",
-      "language": "en",
-      "description": "Copper futures rallied after Trump imposed a 15% U.S. tariff on refined copper imports from Jan. 1. The duty rises to 30% in 2028.",
-      "summary": "Os futuros do cobre subiram depois que Trump impôs uma tarifa dos EUA de 15% sobre as importações de cobre refinado a partir de 1º de janeiro. A tarifa sobe para 30% em 2028.",
-      "translationStatus": "translated",
-      "topic": "Eleições e política",
-      "context": "Disputas e decisões políticas influenciam câmbio, juros futuros e apetite por risco. Sondagens medem intenção, não resultado; mercados reagem à diferença entre o esperado e o confirmado.",
-      "question": "O que já estava no preço e o que a notícia muda no cenário eleitoral ou na agenda do governo?",
-      "topicEn": "Elections and politics",
-      "contextEn": "Political disputes and decisions sway the exchange rate, future rates and risk appetite. Polls measure intent, not results; markets react to the gap between expected and confirmed.",
-      "questionEn": "What was already priced in and what does this story change in the electoral landscape or the government agenda?",
-      "score": 39.02
+      "score": 35.64
     },
     {
       "title": "O mercado de títulos está emitindo um alerta de 5% para as ações e a economia antes de 2027",
@@ -420,7 +540,7 @@
       "topicEn": "Fiscal and activity",
       "contextEn": "Activity and public accounts influence tax revenue, credit demand and risk perception. Compare real and nominal values, the reference period and revisions before calling a trend.",
       "questionEn": "Is the move a one-off or does it show up in a comparable data series?",
-      "score": 38.7
+      "score": 34.93
     },
     {
       "title": "Como o mercado de ações foi transformado em 2027",
@@ -439,26 +559,27 @@
       "topicEn": "Companies and markets",
       "contextEn": "Earnings, funding conditions and expectations change how companies are valued. A stock rising does not prove structural improvement; check the headline against profits, debt and cash generation.",
       "questionEn": "What changed in results or expectations, and over which horizon?",
-      "score": 38.48
+      "score": 34.71
     },
     {
-      "title": "Previsão do mercado imobiliário para 2027: taxas de hipotecas, preços de casas e o curinga da IA",
-      "titleOriginal": "2027 housing market forecast: Mortgage rates, home prices and the AI wild card",
-      "url": "https://www.cnbc.com/2026/12/31/2027-housing-market-forecast-mortgage-rates-home-prices-and-ai.html",
+      "title": "Os houthis estão instalando minas em um ponto de estrangulamento do petróleo no sul do Mar Vermelho, segundo as forças armadas sauditas",
+      "titleOriginal": "Houthis deploy mines at oil chokepoint in southern Red Sea, Saudi military says",
+      "url": "https://www.cnbc.com/2026/12/31/houthi-mine-red-sea-saudi-arabia-iran-war.html",
       "category": "Mercados",
       "source": "CNBC",
-      "publishedAt": "2026-12-31T18:06:35+00:00",
+      "publishedAt": "2026-12-31T17:45:33+00:00",
       "language": "en",
-      "description": "Experts forecast trends in the housing market for 2027, including how the artificial intelligence boom could reshape all aspects of residential real estate.",
-      "summary": "Os especialistas prevêem tendências no mercado imobiliário para 2027, incluindo como o boom da inteligência artificial poderá remodelar todos os aspectos do imobiliário residencial.",
+      "description": "The Saudi-led coalition fighting the Houthis has discovered and removed 26 naval mines so far, said a spokesman for the coalition in a statement.",
+      "summary": "A coalizão liderada pela Arábia Saudita que combate os houthis descobriu e removeu 26 minas navais até o momento, disse um porta-voz da coalizão em um comunicado.",
       "translationStatus": "translated",
-      "topic": "Empresas e mercados",
-      "context": "Resultados, condições de financiamento e expectativas mudam a avaliação de empresas. Alta de uma ação não prova melhora estrutural; confronte a manchete com lucros, dívida e geração de caixa.",
-      "question": "O que mudou nos resultados ou nas expectativas, e em qual horizonte?",
-      "topicEn": "Companies and markets",
-      "contextEn": "Earnings, funding conditions and expectations change how companies are valued. A stock rising does not prove structural improvement; check the headline against profits, debt and cash generation.",
-      "questionEn": "What changed in results or expectations, and over which horizon?",
-      "score": 38.4
+      "translationProvider": "MyMemory",
+      "topic": "Energia e commodities",
+      "context": "Energia e matérias-primas entram nos custos de transporte e produção. Choques de oferta podem afetar a inflação e a renda de países exportadores e importadores de maneiras diferentes.",
+      "question": "A mudança vem da oferta, da demanda ou do risco de interrupção?",
+      "topicEn": "Energy and commodities",
+      "contextEn": "Energy and raw materials feed into transport and production costs. Supply shocks can affect inflation and the income of exporters and importers in different ways.",
+      "questionEn": "Does the move come from supply, demand or disruption risk?",
+      "score": 34.45
     },
     {
       "title": "ONS prepara novas medidas para controlar excedente de energia",
@@ -477,26 +598,27 @@
       "topicEn": "Energy and commodities",
       "contextEn": "Energy and raw materials feed into transport and production costs. Supply shocks can affect inflation and the income of exporters and importers in different ways.",
       "questionEn": "Does the move come from supply, demand or disruption risk?",
-      "score": 44.94
+      "score": 41.17
     },
     {
-      "title": "Dívidas do MEI serão perdoadas automaticamente a partir desta sexta",
-      "titleOriginal": "Dívidas do MEI serão perdoadas automaticamente a partir desta sexta",
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dividas-do-mei-serao-perdoadas-automaticamente-partir-desta-sexta",
-      "category": "Brasil",
-      "source": "Agência Brasil",
-      "publishedAt": "2026-12-31T17:06:00+00:00",
-      "language": "pt",
-      "description": "Microempreendedores Individuais (MEIs) com dívidas de Previdência com a União poderão ter os débitos perdoados automaticamente a partir desta sexta-feira, 1º de janeiro. Prevista em lei complementar sancionada em outubro",
-      "translationStatus": "original",
-      "summary": "Microempreendedores Individuais (MEIs) com dívidas de Previdência com a União poderão ter os débitos perdoados automaticamente a partir desta sexta-feira, 1º de janeiro. Prevista em lei complementar sancionada em outubro",
-      "topic": "Fiscal e atividade",
-      "context": "Atividade e contas públicas influenciam arrecadação, demanda por crédito e percepção de risco. Compare valores reais e nominais, o período de referência e revisões antes de concluir uma tendência.",
-      "question": "O movimento é pontual ou aparece em uma série de dados comparáveis?",
-      "topicEn": "Fiscal and activity",
-      "contextEn": "Activity and public accounts influence tax revenue, credit demand and risk perception. Compare real and nominal values, the reference period and revisions before calling a trend.",
-      "questionEn": "Is the move a one-off or does it show up in a comparable data series?",
-      "score": 44.89
+      "title": "A China ensaiou como manter as forças dos EUA fora de um conflito com Taiwan, diz o Pentágono",
+      "titleOriginal": "China rehearsed keeping U.S. forces out of a Taiwan conflict, Pentagon says",
+      "url": "https://www.cnbc.com/2026/12/31/china-taiwan-military-us-pentagon-report.html",
+      "category": "Mercados",
+      "source": "CNBC",
+      "publishedAt": "2026-12-31T17:03:21+00:00",
+      "language": "en",
+      "description": "China rehearsed ways to keep U.S. forces out of a Taiwan conflict as it expanded options to strike, blockade or seize the island, according to the Pentagon.",
+      "summary": "A China ensaiou maneiras de manter as forças dos EUA afastadas de um conflito em Taiwan à medida que ampliava suas opções de atacar, bloquear ou tomar a ilha, segundo o Pentágono.",
+      "translationStatus": "translated",
+      "translationProvider": "MyMemory",
+      "topic": "Comércio e geopolítica",
+      "context": "Conflitos e barreiras comerciais podem alterar cadeias de suprimentos, fretes e fluxos de capital. Um risco político só se traduz em efeito econômico conforme sua duração, escala e exposição dos países.",
+      "question": "Qual é o canal econômico concreto: energia, comércio, moeda ou financiamento?",
+      "topicEn": "Trade and geopolitics",
+      "contextEn": "Conflicts and trade barriers can alter supply chains, freight and capital flows. A political risk only becomes an economic effect through its duration, scale and exposure.",
+      "questionEn": "What is the concrete economic channel: energy, trade, currency or financing?",
+      "score": 34.1
     },
     {
       "title": "Por que os EUA proibiram os carros chineses?",
@@ -515,45 +637,7 @@
       "topicEn": "Fiscal and activity",
       "contextEn": "Activity and public accounts influence tax revenue, credit demand and risk perception. Compare real and nominal values, the reference period and revisions before calling a trend.",
       "questionEn": "Is the move a one-off or does it show up in a comparable data series?",
-      "score": 6.98
-    },
-    {
-      "title": "CMN reduz juros para parte de famílias do Minha Casa, Minha Vida",
-      "titleOriginal": "CMN reduz juros para parte de famílias do Minha Casa, Minha Vida",
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/cmn-reduz-juros-para-parte-de-familias-do-minha-casa-minha-vida",
-      "category": "Brasil",
-      "source": "Agência Brasil",
-      "publishedAt": "2026-12-31T14:22:00+00:00",
-      "language": "pt",
-      "description": "O Conselho Monetário Nacional (CMN) reduziu os juros dos financiamentos do Programa Minha Casa, Minha Vida com recursos do Fundo Social para famílias da Faixa 3 com renda bruta mensal",
-      "translationStatus": "original",
-      "summary": "O Conselho Monetário Nacional (CMN) reduziu os juros dos financiamentos do Programa Minha Casa, Minha Vida com recursos do Fundo Social para famílias da Faixa 3 com renda bruta mensal",
-      "topic": "Juros e inflação",
-      "context": "Juros alteram o custo do crédito e a taxa usada para avaliar investimentos. Inflação e expectativas influenciam decisões dos bancos centrais; a reação dos ativos depende do que já estava nos preços.",
-      "question": "O dado mudou a expectativa para os próximos juros ou apenas confirmou o esperado?",
-      "topicEn": "Rates and inflation",
-      "contextEn": "Rates change the cost of credit and the discount rate used to value investments. Inflation and expectations steer central banks; asset reactions depend on what was already priced in.",
-      "questionEn": "Did the data shift expectations for the next rates or merely confirm what was expected?",
-      "score": 43.53
-    },
-    {
-      "title": "Trump impõe tarifa de 15% sobre importações de cobre refinado",
-      "titleOriginal": "Trump impõe tarifa de 15% sobre importações de cobre refinado",
-      "url": "https://www.moneytimes.com.br/trump-impoe-tarifa-de-15-sobre-importacoes-de-cobre-refinado/",
-      "category": "Brasil",
-      "source": "MoneyTimes",
-      "publishedAt": "2026-12-31T14:21:11+00:00",
-      "language": "pt",
-      "description": "O presidente dos Estados Unidos, Donald Trump, impôs uma tarifa de 15% sobre as importações de cobre refinado a partir de 1º de janeiro, em uma tentativa de reduzir a",
-      "translationStatus": "original",
-      "summary": "O presidente dos Estados Unidos, Donald Trump, impôs uma tarifa de 15% sobre as importações de cobre refinado a partir de 1º de janeiro, em uma tentativa de reduzir a",
-      "topic": "Eleições e política",
-      "context": "Disputas e decisões políticas influenciam câmbio, juros futuros e apetite por risco. Sondagens medem intenção, não resultado; mercados reagem à diferença entre o esperado e o confirmado.",
-      "question": "O que já estava no preço e o que a notícia muda no cenário eleitoral ou na agenda do governo?",
-      "topicEn": "Elections and politics",
-      "contextEn": "Political disputes and decisions sway the exchange rate, future rates and risk appetite. Polls measure intent, not results; markets react to the gap between expected and confirmed.",
-      "questionEn": "What was already priced in and what does this story change in the electoral landscape or the government agenda?",
-      "score": 43.52
+      "score": 3.21
     },
     {
       "title": "Decisão de Moraes dá fôlego a candidaturas de Marinho e Tereza na disputa contra Alcolumbre no Senado",
@@ -572,7 +656,7 @@
       "topicEn": "Elections and politics",
       "contextEn": "Political disputes and decisions sway the exchange rate, future rates and risk appetite. Polls measure intent, not results; markets react to the gap between expected and confirmed.",
       "questionEn": "What was already priced in and what does this story change in the electoral landscape or the government agenda?",
-      "score": 36.16
+      "score": 32.39
     },
     {
       "title": "O Irã alerta que está “travado e carregado”, enquanto Trump supostamente avalia grandes ataques dos EUA",
@@ -591,7 +675,7 @@
       "topicEn": "Elections and politics",
       "contextEn": "Political disputes and decisions sway the exchange rate, future rates and risk appetite. Polls measure intent, not results; markets react to the gap between expected and confirmed.",
       "questionEn": "What was already priced in and what does this story change in the electoral landscape or the government agenda?",
-      "score": 35.62
+      "score": 31.85
     },
     {
       "title": "Da Gucci à Lululemon: como o erro de um chefe pode prejudicar um negócio",
@@ -610,45 +694,7 @@
       "topicEn": "Fiscal and activity",
       "contextEn": "Activity and public accounts influence tax revenue, credit demand and risk perception. Compare real and nominal values, the reference period and revisions before calling a trend.",
       "questionEn": "Is the move a one-off or does it show up in a comparable data series?",
-      "score": 5.4
-    },
-    {
-      "title": "As melhores e piores ações de 2026: Petrobras aparece na ponta positiva, mas não está sozinha; CSN e Hapvida afundam",
-      "titleOriginal": "As melhores e piores ações de 2026: Petrobras aparece na ponta positiva, mas não está sozinha; CSN e Hapvida afundam",
-      "url": "https://www.moneytimes.com.br/as-melhores-e-piores-acoes-de-2026-petrobras-aparece-na-ponta-positiva-mas-nao-esta-sozinha-csn-e-hapvida-afundam-miql/",
-      "category": "Brasil",
-      "source": "MoneyTimes",
-      "publishedAt": "2026-12-31T10:00:00+00:00",
-      "language": "pt",
-      "description": "O Ibovespa caminha para fechar 2026 em alta, mas o saldo positivo da bolsa brasileira esconde trajetórias bem diferentes entre as empresas listadas na B3. Enquanto algumas ações chegaram a",
-      "translationStatus": "original",
-      "summary": "O Ibovespa caminha para fechar 2026 em alta, mas o saldo positivo da bolsa brasileira esconde trajetórias bem diferentes entre as empresas listadas na B3. Enquanto algumas ações chegaram a",
-      "topic": "Empresas e mercados",
-      "context": "Resultados, condições de financiamento e expectativas mudam a avaliação de empresas. Alta de uma ação não prova melhora estrutural; confronte a manchete com lucros, dívida e geração de caixa.",
-      "question": "O que mudou nos resultados ou nas expectativas, e em qual horizonte?",
-      "topicEn": "Companies and markets",
-      "contextEn": "Earnings, funding conditions and expectations change how companies are valued. A stock rising does not prove structural improvement; check the headline against profits, debt and cash generation.",
-      "questionEn": "What changed in results or expectations, and over which horizon?",
-      "score": 41.34
-    },
-    {
-      "title": "B3 abre no Ano-Novo? Saiba como ficam as negociações na Bolsa, atendimento dos bancos e mais",
-      "titleOriginal": "B3 abre no Ano-Novo? Saiba como ficam as negociações na Bolsa, atendimento dos bancos e mais",
-      "url": "https://www.moneytimes.com.br/b3-abre-no-ano-novo-saiba-como-ficam-as-negociacoes-na-bolsa-atendimento-dos-bancos-e-mais-mlem/",
-      "category": "Brasil",
-      "source": "MoneyTimes",
-      "publishedAt": "2026-12-31T09:30:00+00:00",
-      "language": "pt",
-      "description": "O Ano-Novo altera o funcionamento de bancos, Bolsa de Valores (B3), Correios, Instituto Nacional do Seguro Social (INSS) e outros serviços em todo o Brasil. Enquanto algumas atividades serão suspensas,",
-      "translationStatus": "original",
-      "summary": "O Ano-Novo altera o funcionamento de bancos, Bolsa de Valores (B3), Correios, Instituto Nacional do Seguro Social (INSS) e outros serviços em todo o Brasil. Enquanto algumas atividades serão suspensas,",
-      "topic": "Empresas e mercados",
-      "context": "Resultados, condições de financiamento e expectativas mudam a avaliação de empresas. Alta de uma ação não prova melhora estrutural; confronte a manchete com lucros, dívida e geração de caixa.",
-      "question": "O que mudou nos resultados ou nas expectativas, e em qual horizonte?",
-      "topicEn": "Companies and markets",
-      "contextEn": "Earnings, funding conditions and expectations change how companies are valued. A stock rising does not prove structural improvement; check the headline against profits, debt and cash generation.",
-      "questionEn": "What changed in results or expectations, and over which horizon?",
-      "score": 41.09
+      "score": 1.63
     },
     {
       "title": "Prevê-se que as contas de energia das famílias caiam na primavera - mas apenas 1%",
@@ -667,26 +713,7 @@
       "topicEn": "Energy and commodities",
       "contextEn": "Energy and raw materials feed into transport and production costs. Supply shocks can affect inflation and the income of exporters and importers in different ways.",
       "questionEn": "Does the move come from supply, demand or disruption risk?",
-      "score": 34.03
-    },
-    {
-      "title": "Chefe da Bet365 recebe pagamento de £ 276 milhões, mas lucros caem",
-      "titleOriginal": "Bet365 boss gets £276m payout but profits fall",
-      "url": "https://www.bbc.co.uk/news/articles/cw8rrgvepl5zo",
-      "category": "Mundo",
-      "source": "BBC News",
-      "publishedAt": "2026-12-31T08:11:04+00:00",
-      "language": "en",
-      "description": "The payout for Denise Coates, who founded the firm in 2000, comes as profits drop by about 50%.",
-      "summary": "O pagamento para Denise Coates, que fundou a empresa em 2000, ocorre num momento em que os lucros caem cerca de 50%.",
-      "translationStatus": "translated",
-      "topic": "Fiscal e atividade",
-      "context": "Atividade e contas públicas influenciam arrecadação, demanda por crédito e percepção de risco. Compare valores reais e nominais, o período de referência e revisões antes de concluir uma tendência.",
-      "question": "O movimento é pontual ou aparece em uma série de dados comparáveis?",
-      "topicEn": "Fiscal and activity",
-      "contextEn": "Activity and public accounts influence tax revenue, credit demand and risk perception. Compare real and nominal values, the reference period and revisions before calling a trend.",
-      "questionEn": "Is the move a one-off or does it show up in a comparable data series?",
-      "score": 3.44
+      "score": 30.26
     },
     {
       "title": "Trump assina legislação para proibir carros chineses do mercado dos EUA",
@@ -705,7 +732,7 @@
       "topicEn": "Elections and politics",
       "contextEn": "Political disputes and decisions sway the exchange rate, future rates and risk appetite. Polls measure intent, not results; markets react to the gap between expected and confirmed.",
       "questionEn": "What was already priced in and what does this story change in the electoral landscape or the government agenda?",
-      "score": 33.01
+      "score": 30.0
     },
     {
       "title": "Woolworths diz que ataque cibernético custou US$ 647 milhões à gigante australiana de supermercados",
@@ -724,26 +751,7 @@
       "topicEn": "Companies and markets",
       "contextEn": "Earnings, funding conditions and expectations change how companies are valued. A stock rising does not prove structural improvement; check the headline against profits, debt and cash generation.",
       "questionEn": "What changed in results or expectations, and over which horizon?",
-      "score": 30.28
-    },
-    {
-      "title": "Aumento dos custos e medo de apagões: por dentro da batalha para manter as luzes acesas na Grã-Bretanha",
-      "titleOriginal": "Rising costs and fears of blackouts: Inside the battle to keep Britain's lights on",
-      "url": "https://www.bbc.co.uk/news/articles/cwz0kze7zxjmo",
-      "category": "Mundo",
-      "source": "BBC News",
-      "publishedAt": "2026-12-31T00:07:05+00:00",
-      "language": "en",
-      "description": "Questions are being raised about Britain's energy security and the system's increasing cost.",
-      "summary": "Estão sendo levantadas questões sobre a segurança energética do Reino Unido e o aumento dos custos do sistema.",
-      "translationStatus": "translated",
-      "topic": "Fiscal e atividade",
-      "context": "Atividade e contas públicas influenciam arrecadação, demanda por crédito e percepção de risco. Compare valores reais e nominais, o período de referência e revisões antes de concluir uma tendência.",
-      "question": "O movimento é pontual ou aparece em uma série de dados comparáveis?",
-      "topicEn": "Fiscal and activity",
-      "contextEn": "Activity and public accounts influence tax revenue, credit demand and risk perception. Compare real and nominal values, the reference period and revisions before calling a trend.",
-      "questionEn": "Is the move a one-off or does it show up in a comparable data series?",
-      "score": 0.0
+      "score": 30.0
     },
     {
       "title": "Lula reduz em 18% a presença de mulheres no ministério de seu novo mandato",
@@ -766,11 +774,11 @@
     }
   ],
   "briefing": [
-    "https://www.ft.com/content/62a58427-9b1d-4b9e-b87a-68a6b61a485e?syn-25a6b1a6=1",
-    "https://g1.globo.com/politica/noticia/2026/12/31/fux-propoe-acabar-com-turmas-do-stf-limitar-decisoes-individuais-de-ministros-e-mudanca-nas-regras-de-julgamentos.ghtml",
-    "https://www.poder360.com.br/poder-brasil/site-e-app-da-caixa-tem-instabilidade-nas-apostas-da-mega-da-virada/",
-    "https://www.poder360.com.br/poder-economia/bolsas-dos-eua-tem-perdas-de-ate-276-na-ultima-semana-do-ano/",
-    "https://www.infomoney.com.br/mercados/ouro-fecha-dia-em-alta-mas-encerra-2026-como-o-pior-ano-desde-2013/"
+    "https://www.cnbc.com/2027/01/01/will-the-iran-war-end-in-2027.html",
+    "https://www.bbc.co.uk/news/articles/ckeqqr4qwpv7o",
+    "https://g1.globo.com/trabalho-e-carreira/noticia/2027/01/01/o-que-muda-para-meis-pequenas-empresas-autonomos-e-quem-quer-se-aposentar.ghtml",
+    "https://www.ft.com/content/be786d1e-2ac9-4f7f-a899-f5fbe545ae13?syn-25a6b1a6=1",
+    "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo"
   ],
   "indicators": [
     {
@@ -792,7 +800,7 @@
       "referenceDate": "31/12/2026",
       "source": "Banco Central · SGS",
       "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.1/dados/ultimos/10?formato=json",
-      "checkedAt": "2027-01-01T01:18:55.747699+00:00",
+      "checkedAt": "2027-01-01T08:51:15.520674+00:00",
       "status": "ok"
     },
     {
@@ -803,7 +811,7 @@
       "referenceDate": "01/11/2026",
       "source": "Banco Central · SGS",
       "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.433/dados/ultimos/10?formato=json",
-      "checkedAt": "2027-01-01T01:18:55.287593+00:00",
+      "checkedAt": "2027-01-01T08:51:15.525787+00:00",
       "status": "ok"
     },
     {
@@ -814,7 +822,7 @@
       "referenceDate": "01/11/2026",
       "source": "Banco Central · SGS",
       "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.13522/dados/ultimos/10?formato=json",
-      "checkedAt": "2027-01-01T01:18:55.734358+00:00",
+      "checkedAt": "2027-01-01T08:51:15.525343+00:00",
       "status": "ok"
     }
   ],
@@ -882,7 +890,7 @@
         "url": "https://www.bls.gov/schedule/"
       }
     ],
-    "checkedAt": "2027-01-01T01:18:56.046883+00:00"
+    "checkedAt": "2027-01-01T08:51:15.825690+00:00"
   },
   "method": "Seleção automática por atualidade, relevância temática e diversidade; resumo extraído da descrição RSS, com tradução automática quando disponível. Contexto educativo por tema, sem previsão de preços."
 }
